@@ -19448,5 +19448,35 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-11-29T00:59:37.434502"
+  },
+  "da3e4ea4eb3e": {
+    "id": "da3e4ea4eb3e",
+    "title": "Getting a PC Game Ready for Steam Deck: Eight Checks Before You Ask Valve to Review It",
+    "link": "https://gamedev.net/blogs/entry/2298762-getting-a-pc-game-ready-for-steam-deck-eight-checks-before-you-ask-valve-to-review-it",
+    "summary": "For a lot of small UK studios, the Steam Deck has quietly become a launch platform rather than a nice extra. Players check the compatibility badge on the store page before they buy, and a \"Playable\" or \"Unsupported\" rating can put people off a game that runs perfectly well on a desktop. The good news is that most of what Valve's review looks at is predictable. The less good news is that teams usually discover it the week before release, on a borrowed Deck. A quick caveat: Valve publishes and updates its own Steam Deck compatibility guidance in Steamworks, and …",
+    "published": "Sun, 29 Nov 2026 10:48:01 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-11-29T16:40:04.379122"
+  },
+  "b73852c62fa2": {
+    "id": "b73852c62fa2",
+    "title": "Weapon Trail Project",
+    "link": "https://realtimevfx.com/t/weapon-trail-project/32224",
+    "summary": "First time creating a ribbon trail for a weapon! I had some issues with the ribbon looking very wavy when attached to the sword sockets on the character’s animation. So I decided to test it with just the sword, without the character, and the ribbon looked much smoother and more stable ArtStation Weapon Trail VFX, Tymofii Sukhina 1 post - 1 participant Read full topic",
+    "published": "Sun, 29 Nov 2026 14:14:26 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-11-29T16:39:58.159861"
+  },
+  "c89cf7c11dfa": {
+    "id": "c89cf7c11dfa",
+    "title": "Vil55 : Sketch #70 Ghostly",
+    "link": "https://realtimevfx.com/t/vil55-sketch-70-ghostly/32223",
+    "summary": "Greetings! Been some time since I participated in one of these and couldn’t force myself to document every step along the creation of the effect, so I will break it down later, maybe… The main inspiration for this effect was Dr. Strange as it was the first thing that popped into head when reading the challenge post I am overall happy with the result and may refine it a bit more in the upcoming days, but the deadline is knocking and have to upload as is. Check the Youtube link for better quality 2 posts - 2 participants Read full topic",
+    "published": "Sun, 29 Nov 2026 12:54:48 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-11-29T16:39:58.159911"
   }
 }
