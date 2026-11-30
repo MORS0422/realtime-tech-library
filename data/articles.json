@@ -19498,5 +19498,105 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-11-30T01:45:21.164048"
+  },
+  "a221bab88ca9": {
+    "id": "a221bab88ca9",
+    "title": "Otoy releases OctaneRender 2027.1",
+    "link": "https://www.cgchannel.com/2026/11/otoy-releases-octanerender-2027-1-2/",
+    "summary": "Major release of the GPU renderer adds neural rendering, SDF-to-mesh baking and a new Physical Optics material. See all the changes.",
+    "published": "Mon, 30 Nov 2026 15:49:59 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-11-30T20:43:03.086945"
+  },
+  "fa58a45c4853": {
+    "id": "fa58a45c4853",
+    "title": "Maxon releases Cinema 4D 2027.1 with new AI workflows",
+    "link": "https://www.cgchannel.com/2026/11/maxon-releases-cinema-4d-2027-1-with-new-ai-workflows/",
+    "summary": "3D animation and motion graphics software gets new Agentic licenses and integrates with Maxon's new online generative AI platform.",
+    "published": "Mon, 30 Nov 2026 04:30:49 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-11-30T20:43:03.086975"
+  },
+  "8ef5cdb800d2": {
+    "id": "8ef5cdb800d2",
+    "title": "Maxon releases ZBrush 2027.1 with links to Maxon Plus",
+    "link": "https://www.cgchannel.com/2026/11/maxon-releases-zbrush-2027-1-with-links-to-maxon-plus/",
+    "summary": "Both desktop and iPad editions of the sculpting app now connect to Maxon's new cloud-based asset review and generative AI platform.",
+    "published": "Mon, 30 Nov 2026 04:00:45 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-11-30T20:43:03.086985"
+  },
+  "adc21f69933b": {
+    "id": "adc21f69933b",
+    "title": "Building DunkBall with a small team of AI agents: Android testers wanted",
+    "link": "https://gamedev.net/blogs/entry/2298769-building-dunkball-with-a-small-team-of-ai-agents-android-testers-wanted",
+    "summary": "I&#x27;m building DunkBall, an Android basketball game, with a small team of AI agents helping on code, testing and the website. No cards. No stickers. Just basketball: pick it up and play a quick game. It&#x27;s in Google Play closed testing and needs 12 Android testers who keep it installed for 14 days. To join, first join the group: https://groups.google.com/g/dunkball-testers then install: https://play.google.com/apps/testing/app.playdunkball.game Play a few games each week and tell me one thing that&#x27;s broken or fun. In-game footage below.",
+    "published": "Mon, 30 Nov 2026 18:11:21 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-11-30T20:43:11.928152"
+  },
+  "eeed8d4e6ebd": {
+    "id": "eeed8d4e6ebd",
+    "title": "Digging Deep 2 (Android): tap-to-dig on Mars with an outpost to build. Feedback on the first ten minutes?",
+    "link": "https://gamedev.net/forums/topic/720922-digging-deep-2-android-tap-to-dig-on-mars-with-an-outpost-to-build-feedback-on-the-first-ten-minutes",
+    "summary": "Hi all, I&#x27;m Niklas from Bitrealms Studio. Some of you may remember my post about reviving Digging Deep, a tap-to-dig arcade game I first released in 2014. Digging Deep 2 is the sequel, and it came out on Android this week. The core is the same quick tap-to-dig action, now down a shaft on Mars. You watch your oxygen, avoid mines and rescue stranded crew. The new part is what happens between runs. Everything you bring back goes into an outpost. The Builder handles construction, the Driller digs out space for new rooms, and upgrading the Workshop lets you break …",
+    "published": "Mon, 30 Nov 2026 18:21:15 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-11-30T20:43:11.928181"
+  },
+  "d9d88d101299": {
+    "id": "d9d88d101299",
+    "title": "At 9:45 I was still looking at the same scoreline",
+    "link": "https://realtimevfx.com/t/at-9-45-i-was-still-looking-at-the-same-scoreline/32239",
+    "summary": "That is what this kind of match does to me. A 1-1 draw in the Merseyside derby hangs around longer than it should, and then people start asking what it means for Everton and Liverpool in the standings. I am already irritated by how quickly that turns into noise, because the actual fact is plain enough: points shared, live updates on Sky Sports , and player ratings waiting to be picked over afterwards. That part is simple. The rest is the argument. I think the next thing will be a lot of talk about whether either side should have done more with the game. They always do that after a derby draw. Someone says it felt there for the taking, someone else says a point away from a win is still useful, and then they all sound like they are saying different things when they are really just reacting to the same 1-1 line. It gets old fast. Still, I get why people are checking the standings now. A derby is never only the derby. It becomes a little test of where each club sits after a point is added and nothing really feels finished. That is probably why the result has stayed around for a while this evening. Annoying, really. And yet there it is. 1 post - 1 participant Read full topic",
+    "published": "Mon, 30 Nov 2026 20:00:59 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-11-30T20:43:04.072023"
+  },
+  "58ff7e205e06": {
+    "id": "58ff7e205e06",
+    "title": "maxVFX Gen – standalone FX resource generator (textures, flipbooks, meshes, one-click fracture) – free version",
+    "link": "https://realtimevfx.com/t/maxvfx-gen-standalone-fx-resource-generator-textures-flipbooks-meshes-one-click-fracture-free-version/32233",
+    "summary": "Hi everyone! I’m a game VFX artist (~20 years, mostly Unity, some Unreal) and I built a standalone Windows tool to speed up the boring part of FX work — making the resources. maxVFX Gen – Procedural VFX Texture &amp; Mesh Generator for Unity and Unreal (Windows) What it does Procedural textures : magic circles, portals, trails/slashes, noise, flares, UI rings — layer stack, palettes, variations Flipbooks &amp; sprite sheets : keyframe any parameter or add a one-click dissolve, export PNG sheet + JSON Node-based meshes : spline / lathe / loft with clean UVs (poles and seams handled), triangle count + mobile check Fracture + physics : break a mesh in one click, bake the simulation and export animated FBX for Unity / Unreal Particle and VFX-material preview inside the tool The Free version has every feature (limited to 10 exports, 256 px textures and 1 fracture export), so you can try the whole workflow: I’d really appreciate feedback from this community — what’s missing for your workflow, what feels clunky, what you’d want next. Happy to answer any questions! 2 posts - 1 participant Read full topic",
+    "published": "Mon, 30 Nov 2026 15:01:53 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-11-30T20:43:04.072081"
+  },
+  "3cd2f2d2abd8": {
+    "id": "3cd2f2d2abd8",
+    "title": "Game VFX (Realistic / Stylized / Cinematic) | Freelance & Remote Available",
+    "link": "https://realtimevfx.com/t/game-vfx-realistic-stylized-cinematic-freelance-remote-available/32229",
+    "summary": "Hello everyone. I provide real-time Game VFX production via freelance/outsourcing commissions as well as remote work across Realistic, Stylized, and Cinematic VFX styles. Combining 13 years of commercial production experience with 9 years of training job-ready Game VFX artists, I have spearheaded education leadership while building my own signature VFX works—and I am now eager to return to hands-on studio and project production. If your studio or project is looking for a seasoned VFX artist who can deliver across multiple visual directions and technical pipelines, please feel free to reach out. Experience &amp; Core Strengths 13 Years of Commercial Game VFX: Built commercial production expertise and served as an FX Part Lead across major Korean studios including Neowiz, Nexon, Thingsoft, and Devcat. 9 Years of Talent Cultivation, Signature VFX &amp; Education Leadership: Over the past nine years, I have trained job-ready Game VFX artists for the industry while leading VFX education and crafting my own distinct VFX works, gaining deep insight into quality standards, workflows, and visual direction. Full-Spectrum VFX Styles: Experienced in delivering Realistic, Stylized, and Cinematic real-time VFX tailored to project art direction and performance goals. Blueprint-Driven VFX Technical Art: Capable of building combat mechanics, projectiles, and skill logic directly in Unreal Engine Blueprints, backed by a holistic understanding of Unreal game development as an Epic Games Unreal Authorized Instructor (UAI). Availability &amp; Contact Open to VFX freelance/outsourcing commissions and remote Game VFX roles, as well as hands-on Lead VFX Artist or VFX Technical Artist opportunities. For business inquiries (freelance/outsourcing or remote work), please contact: CJINSUNG@NAVER.COM Please note that I am not fluent in English and communicate primarily in Korean. Strong portfolio breakdowns and clear technical deliverables allow me to collaborate smoothly—feel free to message me if my work fits your team! Rinban 포트폴리오1 1 post - 1 participant Read full topic",
+    "published": "Mon, 30 Nov 2026 04:46:45 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-11-30T20:43:04.072157"
+  },
+  "a8c7686a7143": {
+    "id": "a8c7686a7143",
+    "title": "Tencent-owned Yager files for insolvency after over a decade of tumultuous projects",
+    "link": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+    "summary": "Despite active work and Tencent majority ownership, the studio filed for insolvency with German authorities.",
+    "published": "Mon, 30 Nov 2026 19:15:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-11-30T20:43:20.321009"
+  },
+  "da68c3c9cf49": {
+    "id": "da68c3c9cf49",
+    "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+    "link": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+    "summary": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
+    "published": "Mon, 30 Nov 2026 16:55:06 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-11-30T20:43:20.321029"
   }
 }
