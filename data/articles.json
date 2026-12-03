@@ -19728,5 +19728,75 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-02T05:19:36.847010"
+  },
+  "ff8452a56eda": {
+    "id": "ff8452a56eda",
+    "title": "Watch WeFX’s spectacular VFX breakdown for Reacher Season 4",
+    "link": "https://www.cgchannel.com/2026/12/watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4/",
+    "summary": "Digi-doubles, digital water, and death-defying stunts: see how WeFX created 250 VFX shots for the hit Amazon Prime crime drama.",
+    "published": "Wed, 02 Dec 2026 09:49:33 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-03T09:42:39.456021"
+  },
+  "0b7d4b3e3b6e": {
+    "id": "0b7d4b3e3b6e",
+    "title": "Weather and Time-of-Day in a Small Open-World Game: Six Performance Decisions for US Indie Teams",
+    "link": "https://gamedev.net/blogs/entry/2298793-weather-and-time-of-day-in-a-small-open-world-game-six-performance-decisions-for-us-indie-teams",
+    "summary": "A day-night cycle and a passing rainstorm are some of the cheapest ways to make a small open world feel alive, and some of the easiest ways to lose 8 milliseconds a frame without noticing. For a small US team targeting PC and current consoles, the trap is usually the same: the sky looks great in a test map, then the full world goes in, the sun starts moving, and every lighting shortcut you relied on stops working. These are the six decisions I&#x27;d lock down early, written with Unreal Engine 5 in mind, though most apply to any engine. …",
+    "published": "Thu, 03 Dec 2026 06:48:13 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2026-12-03T09:42:47.905713"
+  },
+  "6f32967d7cef": {
+    "id": "6f32967d7cef",
+    "title": "Into Ember Depths: a free bullet-hell RPG in the browser where everyone shares one island",
+    "link": "https://gamedev.net/forums/topic/720939-into-ember-depths-a-free-bullet-hell-rpg-in-the-browser-where-everyone-shares-one-island",
+    "summary": "Into Ember Depths is free to play in the browser now: https://emberdepths.keerae.com/?src=forum-gamedevnet https://emberdepths.keerae.com/assets/press/gifs/raid.gif It is an online bullet-hell RPG. Everyone on the server shares one island, and the bosses are built for groups, so whoever is nearby can jump in. Death is permanent, and a foe that kills a hero of level 10 or more takes their name until another player hunts it down. There are 41 bosses and a dive with no bottom. Raid Night is every Saturday at 8 pm Eastern, a big event at a set time. The game comes to Steam Early Access in March 2027: …",
+    "published": "Thu, 03 Dec 2026 08:40:27 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-03T09:42:47.905750"
+  },
+  "123cbd8b12cf": {
+    "id": "123cbd8b12cf",
+    "title": "What habit made the biggest difference to how you organize your VFX project files?",
+    "link": "https://realtimevfx.com/t/what-habit-made-the-biggest-difference-to-how-you-organize-your-vfx-project-files/32280",
+    "summary": "I have found that a tidy project is far easier to finish than a messy one, and the habits that keep things organised matter more than any single tool. Here are seven that have worked well for me: Use consistent naming conventions. A clear prefix and suffix scheme makes every asset easy to find and sort. Version everything. Numbered versions mean I can always step back when an experiment goes wrong. Back up automatically. Scheduled copies to a second drive have saved me from more than one disaster. Keep a texture library. Reusable noise, gradients and masks in one place stop me remaking them. Document shader parameters. A short note on what each value does helps when I return months later. Separate source from exports. Keeping working files apart from final outputs avoids accidental overwrites. Clean up weekly. A short tidy of unused assets stops the project folder growing out of control. None of this is glamorous, but together these habits make projects faster to start, easier to share and calmer to finish. What habit has made the biggest difference for you, and what do you wish you had started doing sooner? 1 post - 1 participant Read full topic",
+    "published": "Wed, 02 Dec 2026 20:58:39 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-03T09:42:40.468406"
+  },
+  "8374ac64dabf": {
+    "id": "8374ac64dabf",
+    "title": "Wsp guys i wanted to make a game like blox fruit but i didn't have any penny and knowledge about vfx so can somebody please teach/help me!",
+    "link": "https://realtimevfx.com/t/wsp-guys-i-wanted-to-make-a-game-like-blox-fruit-but-i-didnt-have-any-penny-and-knowledge-about-vfx-so-can-somebody-please-teach-help-me/32270",
+    "summary": "Yes I really need help plz 2 posts - 2 participants Read full topic",
+    "published": "Wed, 02 Dec 2026 10:28:10 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-03T09:42:40.468429"
+  },
+  "88eb96aefd4b": {
+    "id": "88eb96aefd4b",
+    "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
+    "link": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
+    "summary": "State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.",
+    "published": "Wed, 02 Dec 2026 19:13:27 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-03T09:42:51.207410"
+  },
+  "82c81eb1a5a4": {
+    "id": "82c81eb1a5a4",
+    "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
+    "link": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+    "summary": "The studio behind the critically-panned MindsEye has sued a YouTuber alleging that they disseminated confidential information.",
+    "published": "Wed, 02 Dec 2026 17:06:52 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-03T09:42:51.207431"
   }
 }
