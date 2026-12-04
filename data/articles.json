@@ -19798,5 +19798,75 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-03T09:42:51.207431"
+  },
+  "7d400d47d2a0": {
+    "id": "7d400d47d2a0",
+    "title": "ALIS 3.0.0 — The World Breathes",
+    "link": "https://gamedev.net/blogs/entry/2298798-alis-300-the-world-breathes",
+    "summary": "Rebuilt terrain, richer surfaces and a dynamic day-night cycle bring a new atmosphere. Sunlight and shadows follow real geographic locations, dates and local time, accompanied by the sounds of shifting wind and birdlife. For world builders, 3.0.0 introduces a world-scale procedural pipeline: JSON-driven materials, runtime GPU-generated textures, procedural audio and visual effects, alongside Unreal Engine 5.8 Mesh Terrain, Nanite and World Partition. Play. Explore. Contribute. https://github.com/fallintodusk/alis/releases/tag/v3.0.0",
+    "published": "Fri, 04 Dec 2026 03:03:57 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2026-12-04T10:03:41.538591"
+  },
+  "7ee06537305d": {
+    "id": "7ee06537305d",
+    "title": "[Available] Junior Real-Time VFX Artist | Stylized Gameplay VFX in Unity",
+    "link": "https://realtimevfx.com/t/available-junior-real-time-vfx-artist-stylized-gameplay-vfx-in-unity/32305",
+    "summary": "Hi everyone! I’m Tomas, a game programming and design student and I’m looking for my first professional opportunity in real-time VFX for games. I mainly create stylized gameplay effects in Unity, especially fantasy spells, shields, and impacts. I work with Unity’s Particle System, Shader Graph, and VFX Graph, and use C# and animation events to connect effects to gameplay. One of my favorite parts is refining the timing so players can tell when an ability is about to go off and where it lands. Here’s my demo reel: Real-Time VFX Showreel | Unity ArtStation portfolio: https://www.artstation.com/astmo I’m looking for junior roles and internships. If you’re hiring or know of a team that might be a good fit, feel free to message me here or reach out on LinkedIn . Thanks for taking a look! 2 posts - 2 participants Read full topic",
+    "published": "Fri, 04 Dec 2026 07:34:18 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-04T10:03:34.244286"
+  },
+  "f1229ad731e3": {
+    "id": "f1229ad731e3",
+    "title": "Warship Workshop — WebGL2 / Three.js 0.187 space combat VFX WIP & critique welcome",
+    "link": "https://realtimevfx.com/t/warship-workshop-webgl2-three-js-0-187-space-combat-vfx-wip-critique-welcome/32303",
+    "summary": "Hi everyone! Sharing a browser-based 3D space auto-battler we built at Ant Games — Warship Workshop — and would love any VFX critique from folks here, especially around keeping multi-ship broadsides readable in WebGL2. Trailer (in-engine capture): WARSHIP WORKSHOP: Design a Warship, Watch It Fight | Free Browser Game Trailer Live browser build: Ant Games Free 3D Spaceship Builder Game: WARSHIP WORKSHOP | Ant Games Free 3D spaceship builder game in your browser, no download. Build your warship from 289 parts, press FIGHT and watch it battle. Climb a ladder of 1000. Tech &amp; VFX setup: - Stack: Three.js 0.187 / WebGL2 + TypeScript + esbuild. - Scale: 289 modular parts across 41 kinds and 30 hulls in 6 classes (plus an AUTO DESIGN builder and a 1,000-place ladder), so two large ships can fire overlapping lasers, cannons, missiles, shields, thruster plumes, and hull explosions at once. - What we’d love feedback on: 1. Weapon silhouette &amp; color separation when dozens of turrets fire simultaneously against a dark starfield. 2. Impact/shield feedback timing so hits read clearly at fleet-overview camera distance without washing out the ship silhouettes. 3. Explosion pacing and debris layering under browser WebGL2 draw-call budgets. It’s free, no pay to win, no sign-up, and plays directly in the browser with nothing to install (in-game UI is in English; game pages are in English and Simplified Chinese). Full disclosure: built with heavy Claude AI assistance alongside AI-assisted 3D/art. Any honest critique on the real-time effects or readability is super appreciated! 1 post - 1 participant Read full topic",
+    "published": "Fri, 04 Dec 2026 07:34:10 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-04T10:03:34.244379"
+  },
+  "5fac252af612": {
+    "id": "5fac252af612",
+    "title": "Activision acquires Methodical Games to develop next Halo title",
+    "link": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+    "summary": "Despite numerous layoffs and studio divestitures, Xbox has acquired Methodical Games to lead development on a future Halo game.",
+    "published": "Thu, 03 Dec 2026 20:30:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-04T10:03:43.911124"
+  },
+  "5b0e08904269": {
+    "id": "5b0e08904269",
+    "title": "Activision QA testers win a victory with a ratified union contract",
+    "link": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+    "summary": "The three-year contract improves pay and working conditions, which the union hopes sends a message to other game studios.",
+    "published": "Thu, 03 Dec 2026 19:30:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-04T10:03:43.911145"
+  },
+  "95b8f4ba68d1": {
+    "id": "95b8f4ba68d1",
+    "title": "Xbox outlines new developer initiatives, including an overhauled review process",
+    "link": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+    "summary": "Xbox is making changes to its developer pipeline that promises major technical and logistical improvements.",
+    "published": "Thu, 03 Dec 2026 16:33:29 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-04T10:03:43.911157"
+  },
+  "25f802153dcb": {
+    "id": "25f802153dcb",
+    "title": "Google unveils new AI game dev tool called Pillowfort",
+    "link": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+    "summary": "Google's new 'experimental game creation tool,' called Pillowfort, is pitched as allowing developers to 'shape a playable 2D or 3D game within minutes.'",
+    "published": "Thu, 03 Dec 2026 15:55:13 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-04T10:03:43.911170"
   }
 }
