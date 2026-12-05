@@ -19868,5 +19868,55 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-04T10:03:43.911170"
+  },
+  "0bbbc2f5e5db": {
+    "id": "0bbbc2f5e5db",
+    "title": "Two saves, one letter, and a door that has to remember the difference",
+    "link": "https://gamedev.net/blogs/entry/2298802-two-saves-one-letter-and-a-door-that-has-to-remember-the-difference",
+    "summary": "I made two saves in my detective game. In both of them the player had the same letter in their pocket and the desk where they&#x27;d picked it up was empty. Yet in one save the red door had to let them into the archive, and in the other it had to stop them. Those two slots turned out to be a useful test of both the scene and the editor I&#x27;m building it in. The step that&#x27;s easy to skip There&#x27;s an envelope on the duty room desk. You can pick it up, open your inventory and examine it …",
+    "published": "Fri, 04 Dec 2026 22:53:54 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-05T02:11:16.267784"
+  },
+  "314b70a987fa": {
+    "id": "314b70a987fa",
+    "title": "[Android][Free] Night300: Horror Survival – My Solo-Developed Unity Horror Game Is Now Available!",
+    "link": "https://gamedev.net/forums/topic/720959-androidfree-night300-horror-survival-my-solo-developed-unity-horror-game-is-now-available",
+    "summary": "Hello everyone! I&#x27;m a solo indie developer and the founder of Lucky Shift Studios. I&#x27;m excited to share my recently released Android game, Night300: Horror Survival , developed using Unity and URP. The game takes place in a mysterious house where you wake up at 3 AM. Your goal is to survive until 6 AM while facing terrifying paranormal events, dangerous creatures and unexpected encounters. Game Features: Immersive first-person survival horror. Atmospheric 3D environments and dynamic lighting. Enemy AI, intense chases and survival combat. Exploration, puzzles and paranormal encounters. Multiple endings based on player decisions. Full English and Turkish voice …",
+    "published": "Fri, 04 Dec 2026 23:23:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-05T02:11:16.267818"
+  },
+  "8fa0bb2be01f": {
+    "id": "8fa0bb2be01f",
+    "title": "Research topic :- Optimization of large scale vfx explosion effects for real-time games using Unreal engine and Houdini",
+    "link": "https://realtimevfx.com/t/research-topic-optimization-of-large-scale-vfx-explosion-effects-for-real-time-games-using-unreal-engine-and-houdini/32310",
+    "summary": "Hi guys!! I am a final year student of bachelor of visual arts in animation and game art. This is my topic for my thesis. I would really appreciate if you’ll took some time out to fill this form, it would be a great help, Thank you!!! docs.google.com Research Questionnaire – Optimization of Large-Scale Explosion VFX for Real-Time... ACADEMIC RESEARCH QUESTIONNAIRE This questionnaire is part of an academic research study titled \"Optimization of Large-Scale Explosion VFX for Real-Time Games Using Houdini and Unreal Engine\". The purpose of this research is to understand existing... 2 posts - 2 participants Read full topic",
+    "published": "Fri, 04 Dec 2026 14:04:54 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-12-05T02:11:07.209856"
+  },
+  "a4380f7c720c": {
+    "id": "a4380f7c720c",
+    "title": "Developers using Godot Engine can now port to console without going through W4 Games",
+    "link": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+    "summary": "W4 Games has donated its console porting technology to the Godot Foundation, which will make its console porting tools available for free.",
+    "published": "Fri, 04 Dec 2026 18:09:10 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-05T02:11:23.271469"
+  },
+  "482e3b743573": {
+    "id": "482e3b743573",
+    "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
+    "link": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+    "summary": "The independent studio started by Greene after PUBG's success appears to have filed for bankruptcy and subsequently closed down.",
+    "published": "Fri, 04 Dec 2026 17:00:06 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-05T02:11:23.271488"
   }
 }
