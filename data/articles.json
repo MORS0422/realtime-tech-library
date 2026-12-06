@@ -19918,5 +19918,25 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-05T02:11:23.271488"
+  },
+  "766f2934a860": {
+    "id": "766f2934a860",
+    "title": "Devlog #002 — Giving the World a Life of Its Own",
+    "link": "https://gamedev.net/blogs/entry/2298804-devlog-002-giving-the-world-a-life-of-its-own",
+    "summary": "Most of this week went into world simulation, performance work and fixing the problems that came up in playtesting. In my introductory blog I talked about wanting a world with a life of its own: this one is about the practicalities of making that happen. The inhabitants of the world One of the things that has always bothered me about RPGs is how frequently the inhabitants of a settlement appear to exist purely for the player&#x27;s benefit. I want the inhabitants of CryptRun to have some semblance of a normal life. Villagers now follow daily routines, spending time at home, …",
+    "published": "Sun, 06 Dec 2026 00:48:27 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-06T16:45:28.178204"
+  },
+  "58a25fac6c72": {
+    "id": "58a25fac6c72",
+    "title": "Omertane - free 1930s mafia strategy MMO in your browser (Open Beta, feedback wanted)",
+    "link": "https://gamedev.net/forums/topic/720902-omertane-free-1930s-mafia-strategy-mmo-in-your-browser-open-beta-feedback-wanted",
+    "summary": "I&#x27;ve been building Omertane, a persistent real-time strategy game set in a hand-drawn isometric 1930s city. You&#x27;re the Don of a young crime family: grow your compound, train troops, recruit Capos and send convoys across one shared city map. A few things I cared about: Progress while you&#x27;re offline. Buildings, training and convoys keep running, so short visits are enough. Your compound can never be destroyed or removed. You can lose resources and soldiers, never the game. Public combat formulas, with luck capped at +/-15%. There&#x27;s a public battle simulator (the War Room) you can try without an account: https://omertane.fun/war-room …",
+    "published": "Sun, 06 Dec 2026 15:42:21 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-06T16:45:28.178231"
   }
 }
