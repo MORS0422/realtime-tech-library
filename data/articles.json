@@ -19948,5 +19948,35 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "ue",
     "fetched_at": "2026-12-07T01:40:03.341902"
+  },
+  "0858f52f9b47": {
+    "id": "0858f52f9b47",
+    "title": "PEEL devlog #2: We flipped the building upside down",
+    "link": "https://gamedev.net/blogs/entry/2298808-peel-devlog-2-we-flipped-the-building-upside-down",
+    "summary": "Originally you went up . Every floor was another set of rooms with another set of wallpapers. By floor five it was clear we had a problem: it was the same game five times. So we turned it around. You start at the top floor and work your way down, and every floor is from an older time. Modern offices at the top, then post-war, then the Depression, then something gothic, then the cellar. Below the cellar is... below the cellar. That sounds like a theme swap. It wasn&#x27;t. Every floor needed its own map layout, its own doors, its …",
+    "published": "Mon, 07 Dec 2026 18:58:09 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-07T21:17:19.508271"
+  },
+  "73b11ff01da9": {
+    "id": "73b11ff01da9",
+    "title": "Dino Dig: can a half-buried dinosaur keep you digging? (iPhone and Android playtest)",
+    "link": "https://gamedev.net/forums/topic/720987-dino-dig-can-a-half-buried-dinosaur-keep-you-digging-iphone-and-android-playtest",
+    "summary": "I’m making Dino Dig, a free fossil puzzle. There’s a dinosaur buried under the board, and only so much room in camp. You choose who digs next. When a bone peeks through, switch to a brush and uncover the skeleton. Play as far as you like. When you put it down, I’d love to know: which level did you reach, and what made you want another dig or decide to stop? iPhone: https://testflight.apple.com/join/g6vWjh5E Android: DM me your Google Play email for an invite.",
+    "published": "Mon, 07 Dec 2026 20:45:25 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-07T21:17:19.508304"
+  },
+  "d9f50dc57e1f": {
+    "id": "d9f50dc57e1f",
+    "title": "[PAID / REMOTE] CrownCards — Senior Unity VFX & Technical Artists",
+    "link": "https://realtimevfx.com/t/paid-remote-crowncards-senior-unity-vfx-technical-artists/32333",
+    "summary": "Hey everyone, I’m Red, and I work with CrownCards , a mobile collectibles platform featuring interactive card pack openings, sneaker boxes, luxury watch reveals, and other premium collectible experiences. We’re expanding our creative team and looking for experienced Unity VFX artists who can bring exceptional visual quality, originality, and independent creative thinking to our platform. We’re looking for artists who can take ownership of an experience from concept to execution, rather than simply following references or predefined instructions. Think premium gacha animations, MagesBox-level polish, stylized anime VFX, cinematic reveals, and exceptional game feel. What you’ll work on Designing original pack, box, and chest opening experiences. Creating cinematic reveal sequences with strong anticipation, impact, and payoff. Developing distinctive visual experiences for different rarity tiers. Creating stylized shaders, particle effects, lighting, and transitions. Independently conceptualizing and pitching new creative ideas. What we’re looking for Strong Unity experience is required. Proficiency with Unity Particle System, Shader Graph, VFX Graph, and custom shaders. A high-quality professional real-time VFX portfolio. Strong artistic direction and independent creative thinking. Ability to turn a broad creative brief into an original, polished experience without constant supervision. Excellent understanding of timing, composition, color, motion, and game feel. Mobile-friendly and performance-conscious VFX. Experience with gacha games, stylized anime effects, or cinematic item reveals is highly desirable. Additional experience with Blender, Houdini, After Effects, Spine, or Three.js is welcome. Portfolio quality, originality, and creative ability matter more to us than formal qualifications. Compensation &amp; working arrangements Fully remote. Highly competitive compensation based on experience and skill. Freelance, contract, and potential full-time opportunities. Paid sample or trial projects. Long-term collaboration for the right candidates. Substantial creative freedom. How to apply Email azarmisan@gmail.com with: Your portfolio or VFX showreel. Two or three of your strongest and most relevant pieces. A brief explanation of your creative contribution to those pieces. Your availability, timezone, and preferred working arrangement. Subject: CrownCards Unity VFX — [Your Name] We’re looking for artists who can push our visual quality forward, challenge existing ideas, and create memorable experiences with their own creative vision. Looking forward to seeing your work! Best regards, Red — CrownCards 1 post - 1 participant Read full topic",
+    "published": "Mon, 07 Dec 2026 20:02:25 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-07T21:17:13.664543"
   }
 }
