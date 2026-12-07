@@ -19938,5 +19938,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-06T16:45:28.178231"
+  },
+  "e4908df56aef": {
+    "id": "e4908df56aef",
+    "title": "Cozy Christmas UI & Menu SFX: 59 wood, glass, bell and gift sounds for holiday games",
+    "link": "https://gamedev.net/forums/topic/720974-cozy-christmas-ui-menu-sfx-59-wood-glass-bell-and-gift-sounds-for-holiday-games",
+    "summary": "Wood Between Studio just released a small sound pack for cozy and holiday games: Cozy Christmas UI &amp; Menu SFX. It has 59 short sounds for menus, buttons, inventory and rewards: wooden clicks, glass chimes, sleigh bells, gift-box opens and soft confirms. Every sound comes as WAV and OGG, ready to drop into Unity, Godot, GameMaker or Unreal. No generative AI was used to make the sounds. $6.99 on itch: https://woodbetweenstudio.itch.io/cozy-christmas-ui-menu-sfx Also on Gumroad: https://woodbetweenstudio.gumroad.com/l/udryrz If you need a wider set of interface sounds, the Game UI &amp; Interface SFX Bundle has 4 packs for $18.99 (normally $29.98): https://itch.io/s/230494/game-ui-interface-sfx-bundle Happy …",
+    "published": "Sun, 06 Dec 2026 18:27:17 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2026-12-07T01:40:03.341902"
   }
 }
