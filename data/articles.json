@@ -20088,5 +20088,125 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-09T04:35:32.982284"
+  },
+  "0ebdb06c87db": {
+    "id": "0ebdb06c87db",
+    "title": "Download the free edition of RenderMan 28",
+    "link": "https://www.cgchannel.com/2026/12/download-the-free-edition-of-renderman-28/",
+    "summary": "Free edition of the renderer is licensed for personal use and tools development. Compatible with Blender, Houdini, Katana and Maya.",
+    "published": "Wed, 09 Dec 2026 09:24:00 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-09T22:59:12.952989"
+  },
+  "09f6dfc1d374": {
+    "id": "09f6dfc1d374",
+    "title": "Pixar releases RenderMan 28",
+    "link": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+    "summary": "Check out the new features in the heavyweight production renderer, including GPU denoising and support for Gaussian Splatting.",
+    "published": "Wed, 09 Dec 2026 09:10:18 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-09T22:59:12.953004"
+  },
+  "b5142e8c8da0": {
+    "id": "b5142e8c8da0",
+    "title": "Arachnophobes should avoid PFX’s superb VFX breakdown for Crawlers",
+    "link": "https://www.cgchannel.com/2026/12/arachnophobes-should-avoid-pfxs-brilliant-vfx-breakdown-for-crawlers/",
+    "summary": "It's beautifully constructed, but it shows the 3D modeling, look dev, rigging and simulation of thousands of CG spiders in unnerving detail.",
+    "published": "Tue, 08 Dec 2026 06:00:49 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-09T22:59:12.953012"
+  },
+  "4e2d111f126b": {
+    "id": "4e2d111f126b",
+    "title": "ML Motion Inbetweener is a free AI inbetweener for Maya and Blender",
+    "link": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+    "summary": "Set the key poses for your animation and have Naughty Dog TD Mauro Lopez's neat tool generate your character's motion between them.",
+    "published": "Tue, 08 Dec 2026 04:30:00 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-09T22:59:12.953020"
+  },
+  "77805d3ca01f": {
+    "id": "77805d3ca01f",
+    "title": "Watch Outpost VFX’s impressive VFX breakdown for The Uprising",
+    "link": "https://www.cgchannel.com/2026/12/watch-outpost-vfxs-impressive-vfx-breakdown-for-the-uprising/",
+    "summary": "See the extensive CG environments and crowds that Outpost created for the historical drama, set during England's 1381 Peasants' Revolt.",
+    "published": "Mon, 07 Dec 2026 14:08:56 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-09T22:59:12.953027"
+  },
+  "3e6808d917ca": {
+    "id": "3e6808d917ca",
+    "title": "[iOS] Taxitto: Cardboard Taxi Game, one-thumb arcade driving through 31 cardboard cities",
+    "link": "https://gamedev.net/forums/topic/721002-ios-taxitto-cardboard-taxi-game-one-thumb-arcade-driving-through-31-cardboard-cities",
+    "summary": "hi, i&#x27;m the solo developer of Taxitto, which came out on ios this week. it&#x27;s a one-thumb arcade taxi game in a handmade cardboard world. you drag one thumb to steer, gas and dash, hard turns make the cab drift, and smashing cardboard stalls, crates and signs back to back grows your combo, until the cardboard police cars show up. there are 31 real cities rebuilt in cardboard, each with its own taxi and its own gadget for dealing with the cops. runs on iphone, ipad, mac and vision pro. https://apps.apple.com/app/id6837980747 https://taxitto.com",
+    "published": "Wed, 09 Dec 2026 19:05:46 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T22:59:21.045208"
+  },
+  "d12e9eb62db3": {
+    "id": "d12e9eb62db3",
+    "title": "Structuring Layer-Splitting Prompts for Clean SVG and Alpha Cutouts",
+    "link": "https://realtimevfx.com/t/structuring-layer-splitting-prompts-for-clean-svg-and-alpha-cutouts/32370",
+    "summary": "Generating isolated web graphics with single-sentence prompts routinely merges foreground subjects into messy background gradients that take extra time to mask manually. Whenever stroke weights or brand accent colors drift between iterations, design systems lose visual consistency. Breaking prompts into explicit layer boundaries and color tokens solves most rework before rendering begins. Locking Brand HEX Codes and Cutout Margins Separating subject geometry from transparent alpha backdrops keeps exported components ready for both light and dark UI cards. Creators experimenting with Nano Banana 3 can review 2K showcase examples, test live editable SVG outputs, and refine structured layer-splitting prompts before exporting production graphics. Keeping camera angles uniform across an icon set makes multi-card layouts look cohesive. Cleaning Vector Nodes Before Deployment Inspect exported SVGs in a plain text editor to strip redundant wrapper groups and keep file sizes small. For raster alpha PNGs, check edge anti-aliasing over dark and light test backgrounds so no faint fringe appears on live landing pages. 1 post - 1 participant Read full topic",
+    "published": "Wed, 09 Dec 2026 19:27:47 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-09T22:59:14.346756"
+  },
+  "3c72cd2942a3": {
+    "id": "3c72cd2942a3",
+    "title": "Sketch #70: Winners and Badges!",
+    "link": "https://realtimevfx.com/t/sketch-70-winners-and-badges/32362",
+    "summary": "WINNERS AND BADGES Here are your winners for last month’s sketch! In 1st place @its_tassana https://realtimevfx.com/t/elias-sketch-69/31592/5 Second Place @Hovl https://realtimevfx.com/t/rengifs-sketch-69/31405/5 Congrats to the winners! Thanks again to all our participants (there were so many of you!), and see you on another sketch 1 post - 1 participant Read full topic",
+    "published": "Wed, 09 Dec 2026 10:35:50 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-09T22:59:14.346784"
+  },
+  "fedeb2de9b13": {
+    "id": "fedeb2de9b13",
+    "title": "Choosing print-safe photo crops for custom 2027 wall calendars",
+    "link": "https://realtimevfx.com/t/choosing-print-safe-photo-crops-for-custom-2027-wall-calendars/32361",
+    "summary": "Family photos that look crisp on a phone screen often turn soft or awkwardly cropped once they hit glossy wall-calendar stock. Before arranging twelve monthly pages, check the pixel dimensions of each vertical or horizontal shot so important faces sit well inside the trim margin. Matching photo orientation to the grid layout prevents heavy zooming. Wide landscape travel shots belong above full-width month grids, while portrait snapshots work better in split-column layouts with clean white borders around the date cells. Using an online photo calendar maker lets you preview 300 DPI print exports, test caption placement, and compare seasonal themes side by side before sending files to a local print shop. Keep date-box labels short so birthdays and travel reminders stay legible from across a kitchen or desk. Dark text on muted pastel backgrounds prints far more reliably than thin white fonts over busy foliage or bright sky. Exporting a single test page on matte paper first catches color shifts early and ensures your finished gift arrives looking sharp from January through December. 1 post - 1 participant Read full topic",
+    "published": "Wed, 09 Dec 2026 10:05:00 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-09T22:59:14.346814"
+  },
+  "b9d47d0e2457": {
+    "id": "b9d47d0e2457",
+    "title": "Notes on building clean stylized particle timing and shaders",
+    "link": "https://realtimevfx.com/t/notes-on-building-clean-stylized-particle-timing-and-shaders/32359",
+    "summary": "Hello everyone, I have been following the sketch threads and shader breakdowns on this forum for quite some time and finally registered to join the community. Most of my personal practice focuses on real-time stylized effects, particularly snappy anticipation frames, readable silhouettes, and keeping particle overdraw under control. Lately I have been spending more time studying hand-painted flipbooks paired with simple UV distortion rather than relying on heavy simulation caches. It is always surprising how much personality a basic two-layer burst can carry when the timing curve and color ramp are tuned carefully. I usually work with lightweight prototypes in my spare time and enjoy breaking down how different games handle impact frames and dissipation trails. Looking forward to sharing small studies, reading critiques, and learning from the artists here. 1 post - 1 participant Read full topic",
+    "published": "Wed, 09 Dec 2026 09:55:34 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-09T22:59:14.346837"
+  },
+  "e16d153bfdd6": {
+    "id": "e16d153bfdd6",
+    "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+    "link": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+    "summary": "The new deal would reportedly merge both companies under one banner under familiar leadership.",
+    "published": "Wed, 09 Dec 2026 18:41:15 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T22:59:22.900864"
+  },
+  "943156834759": {
+    "id": "943156834759",
+    "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
+    "link": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+    "summary": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
+    "published": "Wed, 09 Dec 2026 15:29:36 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T22:59:22.900878"
   }
 }
