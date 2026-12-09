@@ -20048,5 +20048,45 @@
     "source_name": "Game Developer",
     "category": "ue",
     "fetched_at": "2026-12-08T19:57:41.294592"
+  },
+  "cae5cadb2f75": {
+    "id": "cae5cadb2f75",
+    "title": "How to Design Puzzle Hints Without Taking Away the Challenge",
+    "link": "https://gamedev.net/blogs/entry/2298811-how-to-design-puzzle-hints-without-taking-away-the-challenge",
+    "summary": "An actionable seven-stage disclosure model for word games and other logic puzzles where players need help without losing control of the solution. A player has been staring at the same puzzle for several minutes. They want help. They do not want the game to complete itself. Most hint systems offer a blunt choice: no help or a near-complete answer. That design misses the interesting middle ground where the player learns something and still performs the decisive reasoning. A good hint system should help players recover momentum while preserving the satisfaction of discovery. This article describes a progressive disclosure model using …",
+    "published": "Tue, 08 Dec 2026 19:31:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T04:35:31.519951"
+  },
+  "f26e16053334": {
+    "id": "f26e16053334",
+    "title": "[Recruiting] Advance Volleyball — First-Person Multiplayer Volleyball Game using UnityEngine",
+    "link": "https://gamedev.net/forums/topic/720958-recruiting-advance-volleyball-first-person-multiplayer-volleyball-game-using-unityengine",
+    "summary": "We are building Advance Volleyball, a realistic 3D first-person volleyball simulation designed for PC and Steam. Our goal is to deliver an authentic competitive sports experience where each player controls an individual athlete in a multiplayer volleyball match. Open positions: Game Programmer Multiplayer/Networking Programmer 3D Artist Character Animator Game Designer UI/UX Designer Project information: Genre: Sports Simulation Perspective: First-person Multiplayer: Up to 12 players Engine: Unity under consideration Platform: PC / Steam Stage: Early development and prototype planning Target release: November 23, 2029 (tentative) Compensation: To be discussed before collaboration begins We are looking for motivated developers who are passionate …",
+    "published": "Wed, 09 Dec 2026 03:18:22 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T04:35:31.519981"
+  },
+  "ec47e21beaa0": {
+    "id": "ec47e21beaa0",
+    "title": "Checking GPU VRAM and SSD headroom before big open-world PC launches",
+    "link": "https://realtimevfx.com/t/checking-gpu-vram-and-ssd-headroom-before-big-open-world-pc-launches/32353",
+    "summary": "Frame-rate drops in modern open-world games rarely come from raw CPU clock speed alone. Insufficient video memory and slow storage streaming cause far more texture pop-in and sudden traversal stutters when driving fast through dense city blocks. Before upgrading parts or tweaking in-game sliders, compare your GPU, RAM, and NVMe specs against realistic target presets. Running a quick hardware check on Can I Run Leonida helps you see whether your current rig hits 1080p medium or 1440p high expectations without digging through scattered forum threads. Pay close attention to 8 GB vs 12 GB VRAM thresholds if you plan to leave ray-traced reflections enabled. Updating chipset drivers, clearing at least 15 percent free space on your primary SSD, and capping background overlays gives older midrange cards noticeable breathing room on launch day. Finally, close browser tabs with hardware acceleration enabled while benchmarking so you get an honest baseline of minimum frame times during heavy street scenes. Small adjustments like these make every browser session smoother, faster, and far more rewarding to revisit later. 1 post - 1 participant Read full topic",
+    "published": "Wed, 09 Dec 2026 00:27:48 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-09T04:33:10.532614"
+  },
+  "3019b5572fa3": {
+    "id": "3019b5572fa3",
+    "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
+    "link": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
+    "summary": "&quot;Skrib doon,&quot; indeed.",
+    "published": "Tue, 08 Dec 2026 21:42:35 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-09T04:35:32.982284"
   }
 }
