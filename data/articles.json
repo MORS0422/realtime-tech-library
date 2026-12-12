@@ -20358,5 +20358,25 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-12T01:02:44.965590"
+  },
+  "8d70a2d4bb9a": {
+    "id": "8d70a2d4bb9a",
+    "title": "When the detective knows more than the player",
+    "link": "https://gamedev.net/blogs/entry/2298834-when-the-detective-knows-more-than-the-player",
+    "summary": "Imagine you’re playing a detective game. You open a folder, leaf through the documents and go back to the archivist. Suddenly you have the option to ask her what happened to page 17. There’s just one small problem. You hadn’t even noticed it was missing. Your detective had. I’ve been thinking about moments like this while building a small mystery called Case 17 and working on the next major update to TROK ENGINE , my editor for narrative games. When has the player actually found the clue? In one scene, Vera, the archivist, points you to a red folder on …",
+    "published": "Sat, 12 Dec 2026 21:42:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T23:36:08.988734"
+  },
+  "b70da89ed8b7": {
+    "id": "b70da89ed8b7",
+    "title": "I think gamedev communities are in a pretty bad shape. Hobby gamedev nearly non-existent.",
+    "link": "https://gamedev.net/forums/topic/721027-i-think-gamedev-communities-are-in-a-pretty-bad-shape-hobby-gamedev-nearly-non-existent",
+    "summary": "This is my analysis of the shape of the gamedev community as a whole. It&#x27;s probably been like this for a while, but I can&#x27;t unsee it anymore lately. A lot of this is applicable to the internet as a whole. As you all know, gamedev has massively grown as a hobby. It&#x27;s currently &quot;in&quot;. Those people all flock to centralized communities of which there are roughly 1 or 2 on reddit, and about 3-5 more on discord with tens of thousands of members. That&#x27;s pretty much it. Inside those couple of mega communities, people share a common interest in …",
+    "published": "Sat, 12 Dec 2026 19:11:08 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T23:36:08.988770"
   }
 }
