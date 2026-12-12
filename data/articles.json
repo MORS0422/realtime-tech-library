@@ -20248,5 +20248,115 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-11T00:58:18.583355"
+  },
+  "fafc0ee401bb": {
+    "id": "fafc0ee401bb",
+    "title": "Insydium releases NeXus 2026.1 for Blender and Cinema 4D",
+    "link": "https://www.cgchannel.com/2026/12/insydium-releases-nexus-2026-1/",
+    "summary": "Massive update to the multiphysics add-on adds multi-materials, unified dynamics, and new destruction, liquid and fire simulation tools.",
+    "published": "Fri, 11 Dec 2026 07:30:32 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-12T01:02:34.566798"
+  },
+  "e085aaf9f30f": {
+    "id": "e085aaf9f30f",
+    "title": "Film-quality simulation in real time: ZibraGDS 1.0 makes its debut",
+    "link": "https://www.cgchannel.com/2026/12/film-quality-simulation-in-real-time-zibragds-1-0-debuts-at-siggraph-asia/",
+    "summary": "[Sponsored] Launched at SIGGRAPH Asia last week, Zibra AI's geometry compression tech is a revolution in real-time VFX. Find out why.",
+    "published": "Fri, 11 Dec 2026 05:10:25 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-12T01:02:34.566816"
+  },
+  "7fe4f79469e1": {
+    "id": "7fe4f79469e1",
+    "title": "Watch RVX’s VFX breakdown for Season 3 of House of the Dragon",
+    "link": "https://www.cgchannel.com/2026/12/watch-rvxs-vfx-breakdown-for-season-3-of-house-of-the-dragon/",
+    "summary": "Icelandic studio's varied VFX reel ranges from digital environments to Aemond Targaryen's facial scar and an ill-fated CG horse.",
+    "published": "Fri, 11 Dec 2026 05:00:10 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-12T01:02:34.566827"
+  },
+  "c91946bb4c2d": {
+    "id": "c91946bb4c2d",
+    "title": "Maxon releases Redshift 2027.1",
+    "link": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1/",
+    "summary": "Big update to the GPU renderer adds a new Boolean Clipper for cutaway renders, and updates the Fur procedural and Redshift Live.",
+    "published": "Thu, 10 Dec 2026 12:24:28 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-12T01:02:34.566836"
+  },
+  "02392cb3749d": {
+    "id": "02392cb3749d",
+    "title": "See DNEG’s epic VFX breakdown for The Rings of Power Season 3",
+    "link": "https://www.cgchannel.com/2026/12/watch-dnegs-epic-vfx-breakdown-for-the-rings-of-power-s3/",
+    "summary": "See how the studio created the massive CG environments and lava sims for the fantasy series, set in the world of The Lord of the Rings.",
+    "published": "Thu, 10 Dec 2026 05:36:08 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-12T01:02:34.566846"
+  },
+  "545ae8f473a6": {
+    "id": "545ae8f473a6",
+    "title": "Adding Local Co-op to a PC and Console Game: Six Decisions to Settle Before You Build",
+    "link": "https://gamedev.net/blogs/entry/2298829-adding-local-co-op-to-a-pc-and-console-game-six-decisions-to-settle-before-you-build",
+    "summary": "Couch co-op is having a steady revival. Plenty of UK players still share a sofa, a telly and a couple of pads over the Christmas break, and a good local co-op mode can carry a game through word of mouth in a way online features rarely do. It is also one of the easiest features to underestimate. &quot;Just add a second player&quot; touches input, cameras, UI, saves, performance and certification all at once. If your team is planning to add local co-op to a PC and console project, these are the six decisions worth settling on paper before anyone opens …",
+    "published": "Fri, 11 Dec 2026 22:47:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T01:02:42.849482"
+  },
+  "8b3a8aba1fa9": {
+    "id": "8b3a8aba1fa9",
+    "title": "[Android][Free] Brain Backgammon for Four - backgammon for 4 players with a dice twist",
+    "link": "https://gamedev.net/forums/topic/721025-androidfree-brain-backgammon-for-four-backgammon-for-4-players-with-a-dice-twist",
+    "summary": "Hi everyone, I&#x27;m the developer of Brain Backgammon for Four - classic backgammon reimagined for four players on one shared board, with a rule twist that changes how you think about every roll. - The brain rule: roll two dice, pick ONE number, and move by it as many times as the other die shows. A 2 and a 5 is either five moves of 2 or two moves of 5. Every roll is a real decision. - Four colors share a 48-point board - bring all 15 of your checkers home and bear them off before anyone else. - …",
+    "published": "Fri, 11 Dec 2026 22:54:31 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T01:02:42.849512"
+  },
+  "fd0a2782d1f2": {
+    "id": "fd0a2782d1f2",
+    "title": "Arcane Portal & Rune",
+    "link": "https://realtimevfx.com/t/arcane-portal-rune/32386",
+    "summary": "Heyyy everyone !!! Posting my the RealTime VFX “Arcane Portal &amp; Rune” Hope you’ll like it ! https://lnkd.in/p/e6rfjb2n 1 post - 1 participant Read full topic",
+    "published": "Fri, 11 Dec 2026 23:25:49 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-12T01:02:35.618875"
+  },
+  "5877de2e9d74": {
+    "id": "5877de2e9d74",
+    "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+    "link": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+    "summary": "Xbox has also responded to a call to action by Big Walk co-designer Jake Strasser for players to boycott the platform as part of the 'boycott, divest, sanction' (BDS) movement.",
+    "published": "Fri, 11 Dec 2026 20:01:47 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T01:02:44.965563"
+  },
+  "25c69939dc35": {
+    "id": "25c69939dc35",
+    "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+    "link": "https://www.gamedeveloper.com/console/untitled",
+    "summary": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
+    "published": "Fri, 11 Dec 2026 16:52:12 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T01:02:44.965583"
+  },
+  "f652e7a85cdc": {
+    "id": "f652e7a85cdc",
+    "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
+    "link": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+    "summary": "Let's look back at 2026.",
+    "published": "Fri, 11 Dec 2026 15:30:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-12T01:02:44.965590"
   }
 }
