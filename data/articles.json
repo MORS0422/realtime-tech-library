@@ -20378,5 +20378,55 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-12T23:36:08.988770"
+  },
+  "f59d7e4f0677": {
+    "id": "f59d7e4f0677",
+    "title": "Ochrebound Dec 13 engineering pass: RenderHolds, screen-res shadows, and 0 B/s WebGL heap growth",
+    "link": "https://gamedev.net/blogs/entry/2298836-ochrebound-dec-13-engineering-pass-renderholds-screen-res-shadows-and-0-bs-webgl-heap-growth",
+    "summary": "I built Ochrebound , a painted 2.5D browser platformer in Unity 6 (URP 2D, WebGL), solo on a GTX 1660 Ti laptop. This week I ran a full live profiling pass in Chrome across both the GTX 1660 Ti and an Intel UHD integrated GPU and shipped the fixes to production. 1. Composable RenderHolds instead of fighting over Renderer.enabled Climbing from the Old Quarter street to the High Parapet used to hide street renderers by toggling Renderer.enabled . Because a dozen other systems (night stalls, flour sacks, chalk-moths, tier grass) also write Renderer.enabled , switching the hour or quality preset …",
+    "published": "Sun, 13 Dec 2026 07:26:12 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-13T23:24:44.875183"
+  },
+  "e535f13dc772": {
+    "id": "e535f13dc772",
+    "title": "Missing intermediate game states during live multiplayer gameplay despite stable FPS and latency — seeking a netcode perspective",
+    "link": "https://gamedev.net/forums/topic/721011-missing-intermediate-game-states-during-live-multiplayer-gameplay-despite-stable-fps-and-latency-seeking-a-netcode-perspective",
+    "summary": "Hello everyone, I&#x27;m looking for an independent technical perspective from developers experienced in multiplayer networking, game engines and client-server synchronization. For nearly five months, I&#x27;ve been systematically investigating an unusual issue in League of Legends that conventional network and performance diagnostics have failed to explain. 1. Description of the phenomenon The issue does not feel like conventional input latency, rubberbanding or FPS-related stuttering. Instead, intermediate visual states appear to be skipped during live gameplay. Imagine a movement or animation consisting of states A → B → C → D. What I frequently perceive is A → B → D, with …",
+    "published": "Sun, 13 Dec 2026 20:04:51 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-13T23:24:44.875216"
+  },
+  "09c43f6051f9": {
+    "id": "09c43f6051f9",
+    "title": "Mierfx: Sketch #71 Christmas Tree",
+    "link": "https://realtimevfx.com/t/mierfx-sketch-71-christmas-tree/32403",
+    "summary": "Hi! First time posting and first time participating. This will also be my first effect that I make myself I was thinking of making a christmas tree inspired projectile/missile. I am still very much learning to draw, but I made some simple sketches of what I have in mind. Will be doing a lot of research the next couple of days, excited to dive into it! 3 posts - 3 participants Read full topic",
+    "published": "Sun, 13 Dec 2026 20:09:27 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-13T23:24:37.815180"
+  },
+  "e2f7c8dda05d": {
+    "id": "e2f7c8dda05d",
+    "title": "Ice Dash Project",
+    "link": "https://realtimevfx.com/t/ice-dash-project/32400",
+    "summary": "https://www.artstation.com/artwork/ndZzRX 1 post - 1 participant Read full topic",
+    "published": "Sun, 13 Dec 2026 08:44:03 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-13T23:24:37.815197"
+  },
+  "e000f0303567": {
+    "id": "e000f0303567",
+    "title": "Winter VFX Sketch[#71]: Christmas Tree",
+    "link": "https://realtimevfx.com/t/winter-vfx-sketch-71-christmas-tree/32394",
+    "summary": "Festive art by Valeriia Christmas Tree Annual long sketch! The more creativity the better Prompt: Come up with something relating the christmas tree. Timeline: Dec 13th → Jan 31th 11:59 CET Submitting : Create a new topic in the “ Events &gt; 71: Christmas Tree ” category with your name and sketch number in the title (Like this: “Manus: Sketch #71 ” ), and post your updates to your topic during the month! When you are finished, Edit your first post so it holds the final effect in the form of Youtube/Vimeo Video or High-Quality GIFs. Please make sure to read this post with detailed rules if you are new to the sketches : About the Monthly VFX Sketches Events About Monthly VFX Sketches The sketches are a chance to work on something together with the community, to challenge yourself and to show off your skills in a risk-free environment. Each month there will be a prompt, however these prompts aren’t strict instructions. They are meant to get your creative gears turning, you are encouraged to interpret them how you want. Scoring and Winning: Community Voting Judging criteria: Showed process throughout the month Technically and artistically well… Sketch Hall of Fame (People who have Sketch Diamond - x3 wins!) : @Lush @Spyro @Torbach @HoldimProvae If you have any questions, tips or tricks, reply down below! Post on socials with vfxsketch Good luck, Merry Christmas and Happy New Year ! This text will be hidden 1 post - 1 participant Read full topic",
+    "published": "Sat, 12 Dec 2026 18:40:25 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-13T23:24:37.815278"
   }
 }
