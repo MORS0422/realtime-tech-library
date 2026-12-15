@@ -20428,5 +20428,105 @@
     "source_name": "Realtime VFX",
     "category": "ta-render",
     "fetched_at": "2026-12-13T23:24:37.815278"
+  },
+  "385554c04771": {
+    "id": "385554c04771",
+    "title": "Adobe releases Substance 3D Designer 16.1",
+    "link": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/",
+    "summary": "Material-authoring software for games and VFX gets MaterialX support and a new look for the node graph. Check out the other changes.",
+    "published": "Mon, 14 Dec 2026 07:49:22 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-15T04:20:31.056263"
+  },
+  "85855624f909": {
+    "id": "85855624f909",
+    "title": "Adobe releases Substance 3D Sampler 6.1",
+    "link": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-sampler-6-1/",
+    "summary": "3D capture and material creation software gets new Performance mode for low-end hardware. Check out the other changes.",
+    "published": "Mon, 14 Dec 2026 07:00:41 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-15T04:20:31.056280"
+  },
+  "1140a1c4aad9": {
+    "id": "1140a1c4aad9",
+    "title": "Watch Base FX’s varied VFX breakdown for VisionQuest",
+    "link": "https://www.cgchannel.com/2026/12/watch-basefxs-varied-vfx-breakdown-for-visionquest/",
+    "summary": "See the studio's breakdown of its 684 VFX shots from the Marvel superhero series - from the city of Madripoor to a severed eyeball.",
+    "published": "Mon, 14 Dec 2026 06:00:46 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-15T04:20:31.056289"
+  },
+  "a418e466c264": {
+    "id": "a418e466c264",
+    "title": "Free tutorial: Master Fur Sculpting in ZBrush",
+    "link": "https://www.cgchannel.com/2026/12/free-tutorial-master-fur-sculpting-in-zbrush/",
+    "summary": "Master production-proven creature sculpting techniques with Blizzard Entertainment artist Krystal Sae Eua's free 30-minute video tutorial.",
+    "published": "Sat, 12 Dec 2026 07:00:25 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-15T04:20:31.056296"
+  },
+  "c95ce955a2a8": {
+    "id": "c95ce955a2a8",
+    "title": "GlimWorld - More than a gaming platform. A place to play, create, learn and explore.",
+    "link": "https://gamedev.net/blogs/entry/2298845-glimworld-more-than-a-gaming-platform-a-place-to-play-create-learn-and-explore",
+    "summary": "The Story Behind GlimWorld: Why We Created Something Different More than a gaming platform. A place to play, create, learn and explore. Every big idea starts somewhere. Sometimes it begins with a simple thought: What if there was a place where people could do more than just play games? That idea is at the heart of GlimWorld. GlimWorld is an online gaming and creative platform built around a simple vision: bringing gaming, creativity, learning and community together in one place. But GlimWorld isn&#x27;t just about what you can do on the platform. It&#x27;s also about why it was created and …",
+    "published": "Mon, 14 Dec 2026 22:23:22 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-15T04:20:38.187741"
+  },
+  "820bffcba4db": {
+    "id": "820bffcba4db",
+    "title": "Looking for developers",
+    "link": "https://gamedev.net/forums/topic/721062-looking-for-developers",
+    "summary": "E² Games is looking for core developers, A programmer &amp; a 3D artist",
+    "published": "Tue, 15 Dec 2026 02:15:49 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-15T04:20:38.187751"
+  },
+  "410ef60602f0": {
+    "id": "410ef60602f0",
+    "title": "Nori's 2D FX Sketchbook",
+    "link": "https://realtimevfx.com/t/noris-2d-fx-sketchbook/32413",
+    "summary": "Hey everyone! For the past few weeks I have started to dive into 2D hand-drawn VFX and I wanted to share my progress. I also just wanted to have a place were i can share some practice or smaller projects. I am still learning a lot about 2D FX so any feedback would be great! Start of my journey: I started using hand-drawn VFX for a University game project. We wanted to focus on hand-painted feel similar to Wayfinder. This was my first flipbook for the project: With the first flipbook tested and the style solidified i continued making flipbooks for different parts of the project. Visit KATADELVERS | Boo Studios if you want to find out more about the project. 3 posts - 1 participant Read full topic",
+    "published": "Mon, 14 Dec 2026 12:30:54 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-15T04:20:31.990205"
+  },
+  "d763f1c0f758": {
+    "id": "d763f1c0f758",
+    "title": "Spawn Particles Uniformly on a Circle in UE5 Niagara",
+    "link": "https://realtimevfx.com/t/spawn-particles-uniformly-on-a-circle-in-ue5-niagara/32410",
+    "summary": "My latest video is about spawning particles uniformly on a circle. I show 2 approaches to do it in Unreal Engine 5 Niagara, using the built-in or custom modules. You can watch the video here: https://youtu.be/GRTGClED3uc?si=FT3jjdQVbdMIH5NC 1 post - 1 participant Read full topic",
+    "published": "Mon, 14 Dec 2026 07:28:58 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-12-15T04:20:31.990229"
+  },
+  "c62de18dfad3": {
+    "id": "c62de18dfad3",
+    "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+    "link": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+    "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
+    "published": "Mon, 14 Dec 2026 16:31:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-15T04:20:40.549504"
+  },
+  "294e54458b87": {
+    "id": "294e54458b87",
+    "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+    "link": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+    "summary": "Nintendo is cracking down on low-quality games that suffer from 'an apparent lack of sufficient review and quality control.'",
+    "published": "Mon, 14 Dec 2026 14:57:15 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-15T04:20:40.549525"
   }
 }
