@@ -20528,5 +20528,75 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-15T04:20:40.549525"
+  },
+  "cd109f7886dc": {
+    "id": "cd109f7886dc",
+    "title": "Discover how The Third Floor made Optimus Prime: Awakening",
+    "link": "https://www.cgchannel.com/2026/12/discover-how-the-third-floor-created-optimus-prime-awakening/",
+    "summary": "See how the studio used rigging tricks and Hummingbird, its real-time lighting system, to create the new Transformers animated short.",
+    "published": "Tue, 15 Dec 2026 15:34:28 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-16T03:23:01.121472"
+  },
+  "29c2c4e7066d": {
+    "id": "29c2c4e7066d",
+    "title": "Sneak Peek: Footprints in the Snow",
+    "link": "https://gamedev.net/blogs/entry/2298849-sneak-peek-footprints-in-the-snow",
+    "summary": "Sneak peek at a small detail that just went in. What is new: - Footprints in the snow are in. Walking through snow leaves a trail of prints behind you, like in the clip That is the whole update this time. Small detail, but it makes the snow areas feel a lot more alive when you move through them. Status: free unofficial Naruto fan project, in private testing, not playable yet. I am putting a tester list together for when testing opens. PC and mobile with cross play. Discord: https://discord.gg/TDge2GQF4q itch.io: https://shinobistrikers.itch.io/shinobi-strikers-village-wars Reddit: https://www.reddit.com/user/ShinobiStrikersVW/ Linktree: https://linktr.ee/shinobistrikers",
+    "published": "Tue, 15 Dec 2026 19:34:18 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-16T03:23:09.408149"
+  },
+  "90ccbd43e69f": {
+    "id": "90ccbd43e69f",
+    "title": "Orbitals for a missile projectile",
+    "link": "https://realtimevfx.com/t/orbitals-for-a-missile-projectile/32433",
+    "summary": "hi im trying to learn unreal and want to achieve an emitter spawn other particles that rotate around the parent emitter. I have tried using spawn from other emitter but unsure how I could set it to be a burst rather than a spawn rate. My second option I have tried is using a read particle attribute scratch pad and applying it to the rotate around point position which partially work but doesn’t seem consistent as spawn from other emitter. any help or tutorials I can look at that yall recommend would be very appreciated 1 post - 1 participant Read full topic",
+    "published": "Wed, 16 Dec 2026 02:09:45 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-12-16T03:23:02.216038"
+  },
+  "1f15721abc7c": {
+    "id": "1f15721abc7c",
+    "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
+    "link": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+    "summary": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
+    "published": "Tue, 15 Dec 2026 19:10:07 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-16T03:23:11.985396"
+  },
+  "dda28dccb43a": {
+    "id": "dda28dccb43a",
+    "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
+    "link": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+    "summary": "Westin, a co-founder of the IGDA's Game Accessibility Special Interest Group, was a notable champion for accessibility in the game industry.",
+    "published": "Tue, 15 Dec 2026 18:28:46 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-16T03:23:11.985417"
+  },
+  "3f27ea1c03e9": {
+    "id": "3f27ea1c03e9",
+    "title": "007 First Light reaches over 5 million copies sold",
+    "link": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+    "summary": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
+    "published": "Tue, 15 Dec 2026 16:31:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-16T03:23:11.985429"
+  },
+  "be12bc8b0235": {
+    "id": "be12bc8b0235",
+    "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
+    "link": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+    "summary": "What can we learn even though Rockstar's financial reports cloak many of Grand Theft Auto VI's actual development costs, and what info is hidden in plain sight?",
+    "published": "Tue, 15 Dec 2026 15:11:02 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-16T03:23:11.985442"
   }
 }
