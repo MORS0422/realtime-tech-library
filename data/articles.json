@@ -20688,5 +20688,55 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-16T18:35:24.209583"
+  },
+  "40dd75d37cc6": {
+    "id": "40dd75d37cc6",
+    "title": "Hyper-Casual Mechanics Built Around American Food Trucks and Holidays: Five Theme-Driven Ideas to Prototype",
+    "link": "https://gamedev.net/blogs/entry/2298860-hyper-casual-mechanics-built-around-american-food-trucks-and-holidays-five-theme-driven-ideas-to-prototype",
+    "summary": "Hyper-casual games live or die on one mechanic that&#x27;s understood in a second. A theme players already recognize does a lot of that explaining for you: if the screen shows a hot dog cart, nobody needs a tutorial to guess that the job involves sausages and buns. For teams pitching to US players, everyday American food culture and the holiday calendar are a rich source of instantly readable themes. Here are five ideas we&#x27;d prototype, each built around a single core action. 1. Taco truck stack-and-serve Core action: tap to drop fillings into a moving tortilla as it slides along …",
+    "published": "Wed, 16 Dec 2026 21:47:22 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T01:14:59.406584"
+  },
+  "b0bf53736fa5": {
+    "id": "b0bf53736fa5",
+    "title": "[Free][Web] Cavaleiros Celestiais: dark fantasy MMORPG in the browser, beta opens January 2, 2027",
+    "link": "https://gamedev.net/forums/topic/721082-freeweb-cavaleiros-celestiais-dark-fantasy-mmorpg-in-the-browser-beta-opens-january-2-2027",
+    "summary": "The Cavaleiros Celestiais beta opens on January 2, 2027 at 17:00 UTC and runs until January 24. The open alpha stays up until December 22, so there is still time to take a look first. Cavaleiros Celestiais is a free dark fantasy MMORPG with an anime look, made by a small independent studio in Brazil. It runs in the browser on PC and phone with nothing to install, or through a Windows launcher. Every player swears to one of seven Houses, each with its own weapon and way to fight, and crosses twelve regions with dungeons and world bosses built …",
+    "published": "Wed, 16 Dec 2026 18:33:57 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T01:14:59.406605"
+  },
+  "cf95ccc46613": {
+    "id": "cf95ccc46613",
+    "title": "Panic lowers price of Playdate to $199",
+    "link": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
+    "summary": "A video game console getting cheaper in 2026 is a rare sight indeed.",
+    "published": "Wed, 16 Dec 2026 21:15:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T01:15:01.175635"
+  },
+  "361ac820a3cf": {
+    "id": "361ac820a3cf",
+    "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
+    "link": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
+    "summary": "Lost Records: Bloom &amp; Rage is another of Don't Nod's narrative titles getting adapted for television.",
+    "published": "Wed, 16 Dec 2026 20:10:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T01:15:01.175652"
+  },
+  "f211aabea35c": {
+    "id": "f211aabea35c",
+    "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
+    "link": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
+    "summary": "Star Wars: Knights of the Old Republic was supposed to be first revealed at The Game Awards, but a leak almost bumped it from the show, and the publisher had to argue to put it back.",
+    "published": "Wed, 16 Dec 2026 19:01:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T01:15:01.175661"
   }
 }
