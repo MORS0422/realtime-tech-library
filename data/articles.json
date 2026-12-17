@@ -20748,5 +20748,75 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-17T14:48:21.651907"
+  },
+  "cd250ff0522b": {
+    "id": "cd250ff0522b",
+    "title": "Chidori (Early Build)",
+    "link": "https://gamedev.net/blogs/entry/2298865-chidori-early-build",
+    "summary": "Lightning is in testing. This sneak peek shows the early build of the Chidori. What changed: * Chidori: a ball of lightning formed in the hand * The charge builds while it is held, growing bigger and brighter, with lightning spreading across the ground around the user * The charge lights up the area around the user as it grows * It stays active while running, and can be carried across water Still being worked on: * This is an early build, so the visuals, size, and effects are not final * How Chidori interacts with water and the other …",
+    "published": "Thu, 17 Dec 2026 22:45:41 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:18.280005"
+  },
+  "ec90a78688a2": {
+    "id": "ec90a78688a2",
+    "title": "What happens when you let players start at Level 6 instead of Level 1?",
+    "link": "https://gamedev.net/forums/topic/721086-what-happens-when-you-let-players-start-at-level-6-instead-of-level-1",
+    "summary": "Hey everyone, I&#x27;m Amir, part of the team working on Zappz. We&#x27;ve recently introduced something we&#x27;re calling playable slices, which allows us to start a player at a specific point within a mobile game, directly in their browser. One of the things we&#x27;re exploring is whether the beginning of a game is actually the best representation of its gameplay. Developers spend considerable effort designing onboarding experiences, but those introductory levels aren&#x27;t necessarily representative of what makes a game enjoyable. Here&#x27;s a working example where we&#x27;re experimenting with starting players at Level 6. Play Cube Land — Level 6 I&#x27;d love …",
+    "published": "Thu, 17 Dec 2026 22:13:13 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:18.280034"
+  },
+  "26745b7bc516": {
+    "id": "26745b7bc516",
+    "title": "Getting Combat Animations for FX Work",
+    "link": "https://realtimevfx.com/t/getting-combat-animations-for-fx-work/32454",
+    "summary": "Hello everyone! I’m Raphael. This is my first post here, so I apologize for any improper formatting or if this is the wrong category. I recently got into real-time FX a few months ago after doing pre-rendered FX and generalist work for a while here in my university’s program. I want to start working on character / combat-driven FX and looking for free resources sources for animation. I do know of Mixamo, but does anyone have any other resources they know of? I don’t really have money right now, so I would prefer free resources or at least very affordable for a student! 1 post - 1 participant Read full topic",
+    "published": "Thu, 17 Dec 2026 20:34:50 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-17T23:17:53.790986"
+  },
+  "cd8c9bcc7522": {
+    "id": "cd8c9bcc7522",
+    "title": "Report: Head of Halo Studios Pierre Hintze is departing the company",
+    "link": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
+    "summary": "Hintze is reportedly being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
+    "published": "Thu, 17 Dec 2026 19:45:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:21.372158"
+  },
+  "90f079b6a80b": {
+    "id": "90f079b6a80b",
+    "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
+    "link": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
+    "summary": "Rand co-founded the company in 1987 and has been its CEO ever since.",
+    "published": "Thu, 17 Dec 2026 19:01:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:21.372175"
+  },
+  "b1586a61d917": {
+    "id": "b1586a61d917",
+    "title": "GameMaker restructures, lays off undisclosed number of staff",
+    "link": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+    "summary": "The company behind the long-running engine is laying off workers as a &quot;necessary step&quot; in changing its business model.",
+    "published": "Thu, 17 Dec 2026 17:31:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:21.372183"
+  },
+  "c9368d5bf2f4": {
+    "id": "c9368d5bf2f4",
+    "title": "Blackbird Interactive unionizes with CWA Canada",
+    "link": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+    "summary": "The studio behind Hardspace: Shipbreaker and Minecraft Legends unionizes with over 90 percent of the vote in some provinces.",
+    "published": "Thu, 17 Dec 2026 16:08:39 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-17T23:20:21.372191"
   }
 }
