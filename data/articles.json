@@ -20818,5 +20818,65 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-17T23:20:21.372191"
+  },
+  "1ade3e20a8b9": {
+    "id": "1ade3e20a8b9",
+    "title": "Get free VFX image viewer DJV 3.8 and its new $79 Studio edition",
+    "link": "https://www.cgchannel.com/2026/12/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition/",
+    "summary": "Popular open-source image viewer for VFX and animation gets new annotation tools, support for HDR displays - and a new paid edition.",
+    "published": "Thu, 17 Dec 2026 07:00:45 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-18T23:17:05.259248"
+  },
+  "f09a50b59f8f": {
+    "id": "f09a50b59f8f",
+    "title": "Balancing a Deckbuilder's Card Economy: Six Checks Before Your First External Playtest",
+    "link": "https://gamedev.net/blogs/entry/2298873-balancing-a-deckbuilders-card-economy-six-checks-before-your-first-external-playtest",
+    "summary": "Every small team building a roguelike or tactical deckbuilder hits the same wall right before their first outside playtest: the game feels great to the three people who built it, because they already know which cards are bait and which two combos carry a run. Put that same build in front of US players in a closed Discord test or an early Steam Next Fest demo, and the economy starts cracking within an hour. One archetype dominates every run, starter decks feel sluggish, or players stall out on turn two with unplayable hands. Before you hand out keys and ask …",
+    "published": "Fri, 18 Dec 2026 21:52:26 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-18T23:17:11.843969"
+  },
+  "972e4b5b3b68": {
+    "id": "972e4b5b3b68",
+    "title": "007 First Light sequel announced in conjunction with Amazon MGM",
+    "link": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
+    "summary": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
+    "published": "Fri, 18 Dec 2026 19:30:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-18T23:17:14.338891"
+  },
+  "c75ec212e885": {
+    "id": "c75ec212e885",
+    "title": "Sony CEO says the company is not rushing its next-generation consoles",
+    "link": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
+    "summary": "Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.",
+    "published": "Fri, 18 Dec 2026 18:42:07 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-18T23:17:14.338914"
+  },
+  "40004ee5d339": {
+    "id": "40004ee5d339",
+    "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
+    "link": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
+    "summary": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
+    "published": "Fri, 18 Dec 2026 16:45:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-18T23:17:14.338931"
+  },
+  "7f0e3c123c10": {
+    "id": "7f0e3c123c10",
+    "title": "Give yourself a game security primer with GDC's anti-cheat report",
+    "link": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+    "summary": "GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.",
+    "published": "Fri, 18 Dec 2026 16:03:06 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-18T23:17:14.338943"
   }
 }
