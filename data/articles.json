@@ -20878,5 +20878,25 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-18T23:17:14.338943"
+  },
+  "85bcad7f3fb1": {
+    "id": "85bcad7f3fb1",
+    "title": "BLOODY HELL! 1,015 IN SALES!",
+    "link": "https://gamedev.net/blogs/entry/2298870-bloody-hell-1015-in-sales",
+    "summary": "Since our June launch, we have sold over 1,015 copies of Obliteration Universe! The response from players and supporters has been tremendous, and we want to extend a big, fat THANK YOU to everyone who coughed up the shiny shekels. An equally big thanks to everyone who shared our posts, watched our videos, and helped spread the good word of obliteration. However, some people seem to think we&#x27;re getting rich. Hell no! After government taxes, expenses, and everything else, we&#x27;re left with a profit margin of barely 22.5%. Don&#x27;t quit the day job... and we didn&#x27;t. But 1,000 sales is …",
+    "published": "Sat, 19 Dec 2026 10:56:32 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-19T13:45:52.213731"
+  },
+  "de7d6e66ad8d": {
+    "id": "de7d6e66ad8d",
+    "title": "[Free CC0] Godot 4 / Unity 16x16 Pixel RPG UI Starter + 220 Cozy/Retro UI SFX (Browser Previews)",
+    "link": "https://gamedev.net/forums/topic/721108-free-cc0-godot-4-unity-16x16-pixel-rpg-ui-starter-220-cozyretro-ui-sfx-browser-previews",
+    "summary": "I put together two free CC0 1.0 starter packs for cozy sims and retro RPGs, with Godot 4 .tres/Autoload setups, Unity helpers, and live browser previews so you can test them before downloading: Click &amp; Chime (v1.1.1) - 220 UI Sound Effects (WAV + OGG, 44.1 kHz) Wood clicks, kalimba/celesta chimes, pops, switches, fanfares, alerts, chiptune, and paper transitions, plus a pooled Godot 4 audio helper. Browser soundboard (24 samples): https://dajabonite.github.io/click-and-chime-free/ Godot 4 addon repo: https://github.com/DAJabonite/click-and-chime-free Full 220-SFX pack (free / PWYW on itch.io ): https://repopreflight.itch.io/click-and-chime-ui-sfx CrispUI (v1.1.1) - 16x16 Pixel RPG 9-Slice UI Starter (Warm Parchment) 9-slice panels (8px …",
+    "published": "Sat, 19 Dec 2026 10:01:33 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-19T13:45:52.213766"
   }
 }
