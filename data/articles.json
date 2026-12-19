@@ -20898,5 +20898,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-19T13:45:52.213766"
+  },
+  "05daa0dd164e": {
+    "id": "05daa0dd164e",
+    "title": "Kaiser C++/OpenGL card game",
+    "link": "https://gamedev.net/forums/topic/721081-kaiser-copengl-card-game",
+    "summary": "In Saskatchewan, the Ukrainian immigrants played a card game called Kaiser. I got Claude to help with the code and art. The C++/OpenGL code is at: https://github.com/sjhalayka/kaiser",
+    "published": "Sat, 19 Dec 2026 18:33:59 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-19T22:45:08.874027"
   }
 }
