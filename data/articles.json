@@ -20908,5 +20908,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-19T22:45:08.874027"
+  },
+  "69afe9fe10dd": {
+    "id": "69afe9fe10dd",
+    "title": "Two clues, one click too close",
+    "link": "https://gamedev.net/blogs/entry/2298874-two-clues-one-click-too-close",
+    "summary": "There’s a scrap of red ribbon lying across an open ledger in Case 17, a detective game I’m building in TROK ENGINE. You can show the ribbon to the guard. The ledger tells you who signed for the file. You’ll want both, and you can start with either one. Now look at the first panel. Can you tell where you’d click to read the ledger without picking up the ribbon? The hand means “take.” The eye means “inspect.” In the first panel, their edges touch. In a smaller 1152 × 720 window, those same 30-pixel buttons overlapped. Their centres were …",
+    "published": "Sun, 20 Dec 2026 12:08:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-20T13:59:51.029056"
+  },
+  "b954c98bcbd4": {
+    "id": "b954c98bcbd4",
+    "title": "VbRally – a 2005 car physics project, rebooted as a browser rally game",
+    "link": "https://gamedev.net/forums/topic/721116-vbrally-a-2005-car-physics-project-rebooted-as-a-browser-rally-game",
+    "summary": "Hi everyone! I’d like to share VbRally , a retro arcade rally game running entirely in the browser (desktop and mobile): https://vroom.vbarcade.fr A bit of history: this started in 2005 , when my friend ZeBat and I were building a car game in C++. ZeBat wrote the physics: each car is a cube of 8 masses connected by 24 springs. The project stalled back then, but the idea never left us. Twenty years later, I rebooted it in the browser with three.js, keeping that same mass-spring heart. Time trials on rally stages: your best lap becomes a ghost you race …",
+    "published": "Sun, 20 Dec 2026 13:02:34 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-20T13:59:51.029087"
   }
 }
