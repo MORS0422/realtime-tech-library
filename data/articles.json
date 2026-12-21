@@ -20938,5 +20938,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-20T22:59:59.843515"
+  },
+  "02bafbc0d58f": {
+    "id": "02bafbc0d58f",
+    "title": "KillSwitch",
+    "link": "https://gamedev.net/blogs/entry/2298876-killswitch",
+    "summary": "Hey everyone, I’ve been solo/indie-developing KILLSWITCH in Unreal Engine 5.7 under Null Brother Studios, and we’re currently targeting a 2027 release (exact date TBD). We just pushed our first pre-release devlog and wanted to share what the game is all about along with what’s new in v1.4. What is KILLSWITCH? KILLSWITCH is a fast-paced tactical shooter featuring both multiplayer modes and round-based Zombies. Whether you&#x27;re looking for classic competitive gunplay, objective-based modes, or surviving waves of the undead on unique maps, the goal is to pack tight, responsive mechanics and variety into one package. Core Modes: Round-Based Zombies: Fight through …",
+    "published": "Mon, 21 Dec 2026 12:55:33 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2026-12-21T17:28:32.957531"
+  },
+  "eea388cccaed": {
+    "id": "eea388cccaed",
+    "title": "Checking a branching dialogue tree for dead ends before it reaches the engine (and exporting it to Godot Dialogue Manager)",
+    "link": "https://gamedev.net/forums/topic/721040-checking-a-branching-dialogue-tree-for-dead-ends-before-it-reaches-the-engine-and-exporting-it-to-godot-dialogue-manager",
+    "summary": "I made a small offline dialogue graph editor called Quillgraph, and I wrote down the workflow I use for an NPC who needs a hub, a few conditions and a loop. Here is the useful part without the link. Structure. One Choice node as a hub, short spokes, and the &quot;ask why&quot; branch loops back. The example is a made-up gate guard, Bram, with four options. Variables: coins (number, 7), has_pass (bool), asked_why (bool). Options carry conditions and are hidden when false: has_pass, coins &gt;= 5, not asked_why. At the start only three of the four options show. Name the …",
+    "published": "Mon, 21 Dec 2026 14:50:26 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-21T17:28:32.957557"
   }
 }
