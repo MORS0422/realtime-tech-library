@@ -20958,5 +20958,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-21T17:28:32.957557"
+  },
+  "98f72694d7ad": {
+    "id": "98f72694d7ad",
+    "title": "PEEL devlog #6: A scare that misses is worse than no scare",
+    "link": "https://gamedev.net/blogs/entry/2298877-peel-devlog-6-a-scare-that-misses-is-worse-than-no-scare",
+    "summary": "Here&#x27;s a thing that kept happening in playtests. She whispers &quot;don&#x27;t look behind you.&quot; You look behind you. Nothing&#x27;s there. It wasn&#x27;t meant to be a fake-out. The scare had fired while you were looking the wrong way, or it hadn&#x27;t been set up right, or something was standing in the spot it needed. Either way the game spent its scare and you got nothing. Worse, you learned that her warnings don&#x27;t mean anything, and that&#x27;s a lesson you can&#x27;t unlearn. So we rebuilt how scares work. Every floor has a budget of scares. A scare only counts as spent …",
+    "published": "Mon, 21 Dec 2026 17:32:21 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-22T01:56:38.896163"
+  },
+  "61e273a2b95e": {
+    "id": "61e273a2b95e",
+    "title": "Kaskad [Godot] | Would you trade a dog for a better bark?",
+    "link": "https://gamedev.net/forums/topic/721138-kaskad-godot-would-you-trade-a-dog-for-a-better-bark",
+    "summary": "I’m a solo developer making Kaskad, a pixel art autobattler in Godot. You spin the reels to recruit animals. It’s wave two and I’ve already got three dogs. My cat Erwin is outnumbered. 😅 This screenshot is from a test build. I’ll be reworking the UI, the bridge and the character designs. Erwin’s the exception. He’s already approved his own design. 😼 The dog in orange can train the one in green, but the trainer leaves the pack afterward. With the first lesson bonus, I can improve the green dog’s bark and get him to level 3, or go for …",
+    "published": "Tue, 22 Dec 2026 01:23:52 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-22T01:56:38.896203"
   }
 }
