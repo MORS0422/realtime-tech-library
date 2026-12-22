@@ -20978,5 +20978,45 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-22T01:56:38.896203"
+  },
+  "30569a0946eb": {
+    "id": "30569a0946eb",
+    "title": "CaseCraft — Building a Browser Detective Game & Mystery Story Studio",
+    "link": "https://gamedev.net/blogs/entry/2298880-casecraft-building-a-browser-detective-game-mystery-story-studio",
+    "summary": "We have been working on CaseCraft, a browser-based detective interrogation game and mystery story authoring studio that you can play right now at https://casecraft-game.com/. Instead of static branching dialogue trees where you pick from three pre-written options, CaseCraft puts you at a live Detective&#x27;s Desk where you question suspects in your own words, cross-examine alibis against physical evidence, and build cases yourself. A Split-Pane Detective&#x27;s Desk Built for Deduction Investigation runs in a split-pane workspace designed to keep evidence and contradictions front and center without burying players in modal menus: - Case File &amp; Evidence: Inspect crime scene reports and …",
+    "published": "Tue, 22 Dec 2026 04:40:17 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-22T15:29:24.865964"
+  },
+  "67c8eaae865d": {
+    "id": "67c8eaae865d",
+    "title": "[RevShare] Looking for an Art Partner",
+    "link": "https://gamedev.net/forums/topic/721112-revshare-looking-for-an-art-partner",
+    "summary": "A 3D action card game with a unique design and ambitious visual goals. Targeting multiple platforms, with Unreal Engine pushing visual fidelity and Unity focusing on performance and compatibility. In the past, a game like this would have been difficult for a small team to build. Now is the time to unleash the immense productive potential of human–AI collaboration. I&#x27;ve been developing this game for several years. The foundation is now in place, and what it urgently needs is exceptional art to stand out among the flood of AI slop. Coora (Click here to join and learn more: https://hub.slind.uk/ ) …",
+    "published": "Tue, 22 Dec 2026 14:11:24 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2026-12-22T15:29:24.866001"
+  },
+  "da8f54ec161e": {
+    "id": "da8f54ec161e",
+    "title": "Hand-drawn VFX in Spine for Chaos Zero Nightmare",
+    "link": "https://realtimevfx.com/t/hand-drawn-vfx-in-spine-for-chaos-zero-nightmare/32485",
+    "summary": "Hey everyone, it’s been a while! I’ve been working in game VFX for about six years now. I wanted to take a moment to look back and share some of the work I’m most proud of. I started out creating combat effects for Chaos Zero Nightmare and eventually became the VFX lead. Before I show you my own work, I’d love for you to see what we made together as a team. Chaos Zero Nightmare — our team reel CZN VFX highlight These are cutscene effects our team at Super Creative drew by hand and animated in Spine, from early development through live updates. We used our own engine for the game. As our team grew, I began running weekly study sessions, reviewing shots with the artists and putting together our style guides. Meet the Chaos Zero Nightmare VFX team I’ve learned so much from seeing how each artist approaches shape and timing. To my teammates, thank you for the care you put into every shot. I’m proud of what we made together. If you enjoyed the team reel , take a look at the artists’ individual portfolios on ArtStation. Ha Jeong Hyun (nowhereman) Lim Hyo Sun (Dobi) illili Zhin (zhinvfx) Choi Ji Won (C.wony) Park Go Eun (noe) Han Mi Hyun (묘로롱) Oh Seung Wan (happys32) sinamong VFX lead — Hun Young Ha (HUN0) (me) My own VFX work [Chaos Zero Nightmare] VFX works One boss I made the combat FX for was Waltraute . I wanted her to look graceful right up to the moment she hits you. For her ultimate, I used sharp silhouettes against the golden light and played with the timing to make the attack feel huge on a 2D battlefield. I also shared some VFX concepts for Heidemarie, Colossus and Kayron . One thing I like about Spine is how easily I can adjust the timing after drawing a sequence in Krita. If a hit feels soft, for example, I can delay the smoke by two frames to see if it was covering up the strongest drawing in the burst. Outside of the game, I also released my first Unity FX packs and taught a class on hand-drawn effects. Back in my 2020 sketchbook , someone spotted a few lines in a fire trail moving against the main motion. I still love getting feedback like that. If a hit gets lost in either reel, I’d love to know which shot and where your eye went instead. Thanks for watching! Hun Young Ha / HUN0 My contribution to the second reel was VFX. Credit for the other artwork and animation goes to our colleagues at Super Creative. © Super Creative. 1 post - 1 participant Read full topic",
+    "published": "Tue, 22 Dec 2026 12:32:28 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-22T15:29:19.901702"
+  },
+  "551cc840ed97": {
+    "id": "551cc840ed97",
+    "title": "Some retro-style pixel effects that I created for a client",
+    "link": "https://realtimevfx.com/t/some-retro-style-pixel-effects-that-i-created-for-a-client/32478",
+    "summary": "Some retro-style pixel effects that I created for a client. Thank you very much to my client. This is my showreel effect. All effect never reuse for commercial purposes. Here are some pixel-style effects I created for a client, including explosions, slashes, and projectile/bow-related effects. They feature various elemental themes such as fire, ice, lightning, and darkness. I used Substance Designer to generate the pixel textures and built the effects using a particle system. These effects can be recreated in Roblox if you’re interested. My discord: gemivstyle 1 post - 1 participant Read full topic",
+    "published": "Tue, 22 Dec 2026 02:22:54 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-22T15:29:19.901747"
   }
 }
