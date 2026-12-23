@@ -21058,5 +21058,25 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-23T00:06:28.337361"
+  },
+  "b385e69b6b4a": {
+    "id": "b385e69b6b4a",
+    "title": "Split Songs Into Vocals and Instrumentals Online",
+    "link": "https://gamedev.net/blogs/entry/2298885-split-songs-into-vocals-and-instrumentals-online",
+    "summary": "Online Vocal Remover Looking for a way to separate vocals from instrumentals? Online Vocal Remover makes it simple: upload your MP3, WAV, M4A or OGG file (up to 50 MB), preview both stems for free, then sign in to download. It handles vocal remover tasks, AI stem splitting, and instrumental extraction right in the browser. Paid plans add credits and batch exports for heavier workflows.",
+    "published": "Wed, 23 Dec 2026 13:30:15 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T15:26:07.038113"
+  },
+  "fb7baa298652": {
+    "id": "fb7baa298652",
+    "title": "Choosing the right Level",
+    "link": "https://gamedev.net/forums/topic/721147-choosing-the-right-level",
+    "summary": "Hey everyone, Following my earlier discussion about starting players at Level 6 instead of Level 1 , I&#x27;ve been trying to put a little more structure around how we approach this at Zappz. BrianKononchik made a really interesting point about finding the first genuinely interesting decision a player gets to make, and whether they can develop a strategy on their own. That got me thinking. Could we actually build a rubric for evaluating how good a particular level is as an introduction to a game? Here&#x27;s what I&#x27;m thinking so far, scoring each from 1–5. Intuitiveness — Can I figure …",
+    "published": "Wed, 23 Dec 2026 14:03:50 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T15:26:07.038144"
   }
 }
