@@ -21018,5 +21018,45 @@
     "source_name": "Realtime VFX",
     "category": "ta-render",
     "fetched_at": "2026-12-22T15:29:19.901747"
+  },
+  "539869c7ebad": {
+    "id": "539869c7ebad",
+    "title": "Actin Up Pt 2 Extended",
+    "link": "https://gamedev.net/blogs/entry/2298884-actin-up-pt-2-extended",
+    "summary": "Naruto inspired Survival Open world Player vs Player environment. Fan project made in 2D looking for testers! Crossplay enabled. Comment to get in or join the Discord in bio. Preview - Actin Up Pt 2 Extended (Preview) The full extended version. Just Itachi, dancing on the water, acting up. Watch the preview: TikTok: https://www.tiktok.com/@shinobistrikers/video/7722254565868834061 Instagram: https://www.instagram.com/p/DhRGnkMylDe/ Full - Actin Up Pt 2 Extended The full extended version. Just Itachi, dancing on the water, acting up. Watch the full version: TikTok: https://www.tiktok.com/@shinobistrikers/video/7722255107328429325 Instagram: https://www.instagram.com/p/DhRGxlDym9K/ What changed: - Added Travel - Improved the dance What is shown: - Itachi dancing and acting …",
+    "published": "Tue, 22 Dec 2026 22:53:33 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T00:06:26.277696"
+  },
+  "ee81f5d88067": {
+    "id": "ee81f5d88067",
+    "title": "Bunny Days: Cozy Life Sim — a cozy life sim for Android",
+    "link": "https://gamedev.net/forums/topic/721156-bunny-days-cozy-life-sim-a-cozy-life-sim-for-android",
+    "summary": "Hey everyone! I&#x27;m Jay, the solo dev behind Bunny Days: Cozy Life Sim. I made this one as a slower, cozier change of pace after my other games. You move to Willowbend as a little bunny, fix up your cottage, grow crops, go fishing, and get to know your animal neighbors. There&#x27;s also plenty of decorating to make your cottage feel like home. It&#x27;s free on Google Play, with no ads, no in-app purchases, and it works offline. Google Play: https://play.google.com/store/apps/details?id=com.jayweasel.furyvillage.prototype What do you look for most in a cozy game — the farming, the fishing, the decorating, or just …",
+    "published": "Tue, 22 Dec 2026 23:17:08 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T00:06:26.277733"
+  },
+  "7a7aa5028f71": {
+    "id": "7a7aa5028f71",
+    "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+    "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+    "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+    "published": "Tue, 22 Dec 2026 23:45:57 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T00:06:28.337338"
+  },
+  "449399dc7f6a": {
+    "id": "449399dc7f6a",
+    "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+    "link": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+    "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+    "published": "Tue, 22 Dec 2026 17:35:50 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T00:06:28.337361"
   }
 }
