@@ -21078,5 +21078,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-23T15:26:07.038144"
+  },
+  "114d34df2fae": {
+    "id": "114d34df2fae",
+    "title": "Practical AI Audio Tools for Game Developers: Speech, Music and Sound Effects from One Prompt",
+    "link": "https://gamedev.net/blogs/entry/2298892-practical-ai-audio-tools-for-game-developers-speech-music-and-sound-effects-from-one-prompt",
+    "summary": "Audio is often the last piece of a game prototype to fall into place. Dialogue, ambient music, and interface effects all need to exist before a build feels finished, and small teams rarely have a dedicated sound designer on hand. One option worth looking at is AI music generator from Seed Audio, which covers speech, music and sound effects from a single prompt. Seed Audio generates speech, music and sound effects from a prompt. Alongside those core outputs, it supports voice cloning, video dubbing and stem separation, and exports audio as MP3. For a developer prototyping a cutscene or iterating …",
+    "published": "Wed, 23 Dec 2026 20:17:25 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-23T23:55:31.899453"
+  },
+  "2ac33519a6ba": {
+    "id": "2ac33519a6ba",
+    "title": "Quickly Lightning Dash Project",
+    "link": "https://realtimevfx.com/t/quickly-lightning-dash-project/32490",
+    "summary": "https://www.artstation.com/artwork/5e10Lw 1 post - 1 participant Read full topic",
+    "published": "Wed, 23 Dec 2026 21:50:52 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-23T23:55:24.939239"
   }
 }
