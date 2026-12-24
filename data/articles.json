@@ -21158,5 +21158,45 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-24T15:19:34.008916"
+  },
+  "154511a1ea00": {
+    "id": "154511a1ea00",
+    "title": "Deck 06 Overhaul: Drone Foundry Holdout in My Top-Down Sci-Fi Roguelite Shooter",
+    "link": "https://gamedev.net/blogs/entry/2298899-deck-06-overhaul-drone-foundry-holdout-in-my-top-down-sci-fi-roguelite-shooter",
+    "summary": "Deck 06 has been rebuilt from scratch. The old dialogue-and-escort sequence outside the ship is gone. In its place is the Drone Foundry — a closed defensive arena and an intense holdout where you defend the heart of the drone foundry against successive waves of enemies. Four bridges cross a factory abyss to the central Fabricator Core, with wingman drone platforms in the arena&#x27;s four corners. Enemies pour in through airlocks and wall chutes on all four sides and rush the walkways. Three waves attack the Fabricator Core; if its integrity hits zero, a meltdown detonates the whole bay. Twelve …",
+    "published": "Thu, 24 Dec 2026 17:58:03 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-24T23:52:13.309563"
+  },
+  "66e72c4f9bec": {
+    "id": "66e72c4f9bec",
+    "title": "Shovel For Eggs [Viral] (free on Roblox): what would bring you back for a second session?",
+    "link": "https://gamedev.net/forums/topic/721179-shovel-for-eggs-viral-free-on-roblox-what-would-bring-you-back-for-a-second-session",
+    "summary": "Hi, we&#x27;re RSL Studio. Our Roblox game, Shovel For Eggs [VIRAL], launched yesterday, and we&#x27;d like feedback from other developers while it&#x27;s still early. You follow a trail, tap DIG, draw lucky cards and dig up giant eggs, then hatch them into animals. There are 150+ animals, 21 shovels and 19 zones, plus golden, rainbow, ice and galaxy eggs. For Christmas the dig site is the North Pole, with candy cane eggs and pets. If you have a few minutes to try it, we&#x27;d love to know: After your first egg, was it clear what to do next? Did drawing …",
+    "published": "Thu, 24 Dec 2026 21:01:00 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-24T23:52:13.309597"
+  },
+  "14a5aab8add2": {
+    "id": "14a5aab8add2",
+    "title": "Foxer: Sketch #71 Christmas Tree",
+    "link": "https://realtimevfx.com/t/foxer-sketch-71-christmas-tree/32497",
+    "summary": "Heyo! figured this would be a chance to practice creating smth silly and simple during christmas Started today by setting the scene, let’s see how this goes hehe 1 post - 1 participant Read full topic",
+    "published": "Thu, 24 Dec 2026 21:13:39 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2026-12-24T23:52:06.073659"
+  },
+  "d1c1b4eca7f0": {
+    "id": "d1c1b4eca7f0",
+    "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+    "link": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+    "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
+    "published": "Thu, 24 Dec 2026 15:34:00 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-24T23:52:15.943456"
   }
 }
