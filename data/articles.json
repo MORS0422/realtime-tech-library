@@ -21098,5 +21098,65 @@
     "source_name": "Realtime VFX",
     "category": "ta-render",
     "fetched_at": "2026-12-23T23:55:24.939239"
+  },
+  "cb85016872d5": {
+    "id": "cb85016872d5",
+    "title": "Mercenaries Engineering adds character rigging to Rumba 3.0",
+    "link": "https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/",
+    "summary": "Innovative Maya-compatible animation tool gets a new modular procedural rigging framework, and a live link to Unreal Engine.",
+    "published": "Thu, 24 Dec 2026 10:28:37 +0000",
+    "source_name": "CG Channel",
+    "category": "ue",
+    "fetched_at": "2026-12-24T15:19:27.987448"
+  },
+  "7c0d3dd72124": {
+    "id": "7c0d3dd72124",
+    "title": "Watch Wwwind Studio’s amazing VFX breakdown for Kung Fu",
+    "link": "https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/",
+    "summary": "See the studio's making-of for its huge CG environments and insane combat effects simulations for the Taiwanese martial arts comedy.",
+    "published": "Thu, 24 Dec 2026 04:00:26 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-24T15:19:27.987471"
+  },
+  "04e8e72fdad1": {
+    "id": "04e8e72fdad1",
+    "title": "Get iPad modeling, sculpting and texturing app Uniform 2.0 for free",
+    "link": "https://www.cgchannel.com/2026/12/get-ipad-modeling-sculpting-and-texturing-app-uniform-2-0-for-free/",
+    "summary": "All-in-one iPad and iPhone app for creating assets for games and concept art is now completely free, including for commercial sue.",
+    "published": "Thu, 24 Dec 2026 03:00:58 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-24T15:19:27.987485"
+  },
+  "1316f4b45e15": {
+    "id": "1316f4b45e15",
+    "title": "See how Fin VFX created the CG crowds for The Mosquito Bowl",
+    "link": "https://www.cgchannel.com/2026/12/see-how-fin-vfx-created-the-cg-crowds-for-the-mosquito-bowl/",
+    "summary": "Watch the studio's VFX breakdown video of its crowd simulation, CG environments and invisible effects for the Netflix World War II drama.",
+    "published": "Wed, 23 Dec 2026 04:00:14 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-24T15:19:27.987497"
+  },
+  "b476fab03ae4": {
+    "id": "b476fab03ae4",
+    "title": "tyFlow 2.5 gives the multiphysics plugin a new destruction engine",
+    "link": "https://www.cgchannel.com/2026/12/tyflow-2-5-gives-the-multiphysics-plugin-a-new-destruction-engine/",
+    "summary": "New GPU-accelerated rigid body dynamics engine Impact runs \"up to 100x faster\" than the 3ds Max effects add-on's previous PhysX system.",
+    "published": "Mon, 21 Dec 2026 10:07:32 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-24T15:19:27.987509"
+  },
+  "9a121e2d7f0d": {
+    "id": "9a121e2d7f0d",
+    "title": "28-Episode AI Vibe Coding Series: Building, Marketing & Designing a Solo HTML5 RPG (Open-Source)",
+    "link": "https://gamedev.net/blogs/entry/2298893-28-episode-ai-vibe-coding-series-building-marketing-designing-a-solo-html5-rpg-open-source",
+    "summary": "Hi everyone, I&#x27;m the solo developer behind SNSHero . I put together a 28-episode video series documenting everything from story, web novel, webtoon, animated cutscenes, and BGM production to building a zero-install HTML5 RPG, automated QA, marketing, and monetization using AI vibe coding. Merry Christmas! The full game source code is publicly available as open source on GitHub, so feel free to explore or fork it: Open-Source Repository: https://github.com/Dayyoung/snshero-ep3/ Play Free (No Install): https://snshero.com/?lang=en YouTube Channel (@snshero): https://www.youtube.com/@snshero itch.io Devlog Mirror: SNSHero 28-Episode Series on itch.io 1. Devlog Series (8 Episodes) Full Playlist: https://www.youtube.com/playlist?list=PLb7r9g_XzdL8 EP01: …",
+    "published": "Thu, 24 Dec 2026 11:53:45 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-24T15:19:34.008916"
   }
 }
