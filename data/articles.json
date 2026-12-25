@@ -21198,5 +21198,25 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2026-12-24T23:52:15.943456"
+  },
+  "eef36c9d2ca9": {
+    "id": "eef36c9d2ca9",
+    "title": "Evolved Weapons Finally Feel Evolved — 6 Weapon Evolutions Rebuilt in My Top-Down Sci-Fi Roguelite Shooter",
+    "link": "https://gamedev.net/blogs/entry/2298905-evolved-weapons-finally-feel-evolved-6-weapon-evolutions-rebuilt-in-my-top-down-sci-fi-roguelite-shooter",
+    "summary": "Six evolved weapons, one new rule: an evolution has to change what the gun does, not just add damage to it. HULL PURGE is my top-down sci-fi roguelite shooter. You fight through decks of a hostile ship, build a loadout from weapons and modules, and — if you find the right pair — evolve a weapon into something that plays completely differently. Until this week, most evolutions were mostly a stat bump with a new name. That broke the whole promise of the system, so I rebuilt all six evolutions from scratch. Each one now comes with its own silhouette, …",
+    "published": "Fri, 25 Dec 2026 14:24:07 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-25T15:24:29.903606"
+  },
+  "08ea95dec2d9": {
+    "id": "08ea95dec2d9",
+    "title": "When is a throw over? Replacing a 20-second timeout with settle conditions in a bowling game",
+    "link": "https://gamedev.net/forums/topic/721164-when-is-a-throw-over-replacing-a-20-second-timeout-with-settle-conditions-in-a-bowling-game",
+    "summary": "Hi, I&#x27;m Aitor, founder and CEO of OverFuture Dev. We are rebuilding Bowling Stryke, our 3D bowling game for Android, in Unity 6, and one small question took more thought than we expected: at what point do you stop the simulation and count the pins? The project we picked up answered it with a timeout. Every throw closed after 20 seconds, because the pins never really came to rest. In one test, a perfect game added up to more than five minutes of waiting. What we do now: Only the pins that are still standing are watched. A fallen pin …",
+    "published": "Fri, 25 Dec 2026 14:19:28 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-25T15:24:29.903628"
   }
 }
