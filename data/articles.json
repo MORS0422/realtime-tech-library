@@ -21218,5 +21218,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-25T15:24:29.903628"
+  },
+  "68ba2bade734": {
+    "id": "68ba2bade734",
+    "title": "Scoping a Co-Op Adventure Game: Puzzle and Camera Decisions to Lock Early",
+    "link": "https://gamedev.net/blogs/entry/2298908-scoping-a-co-op-adventure-game-puzzle-and-camera-decisions-to-lock-early",
+    "summary": "Building a two-player co-op adventure looks deceptively close to a single-player adventure on a pitch deck. You add a second character controller, drop in a second spawn point, and assume level design will scale from there. In practice, co-op changes almost every core system you build in pre-production. For small US indie teams aiming for a Steam Next Fest demo or a tight vertical slice, four architectural decisions—camera framing, puzzle co-dependence, drop-in/drop-out flow, and save ownership—should be locked before you block out your second chapter. 1. Lock Shared vs. Split Camera Before Level Metrics Your camera choice dictates room scale, …",
+    "published": "Fri, 25 Dec 2026 21:50:23 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-25T23:39:25.693860"
+  },
+  "eb05fd01b6bf": {
+    "id": "eb05fd01b6bf",
+    "title": "Can you break a train mystery by handing your save to someone else?",
+    "link": "https://gamedev.net/forums/topic/721187-can-you-break-a-train-mystery-by-handing-your-save-to-someone-else",
+    "summary": "I built a rainy station in Three.js for a short detective game called Origine. A train pulls in at 02:17. The last train looks empty. A few minutes later, a door sensor catches up. I work on Basira Memory at SAWM. I wanted to see what happens when the person who starts a case isn&#x27;t the one who finishes it. Could a couple of you try this? Seal the first act, then pass the private link to a friend without telling them what you picked. Ask them what question you left at the microphone. When the case comes back, check …",
+    "published": "Fri, 25 Dec 2026 22:02:34 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-25T23:39:25.693883"
   }
 }
