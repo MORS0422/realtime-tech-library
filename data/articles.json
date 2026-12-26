@@ -21238,5 +21238,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-25T23:39:25.693883"
+  },
+  "1130d5f55e6e": {
+    "id": "1130d5f55e6e",
+    "title": "FIRST CONTACT: 5000 is out on Android — can you tell when an idle RPG needs a gear upgrade?",
+    "link": "https://gamedev.net/forums/topic/721191-first-contact-5000-is-out-on-android-can-you-tell-when-an-idle-rpg-needs-a-gear-upgrade",
+    "summary": "I’m the developer of FIRST CONTACT: 5000, a sci-fi idle RPG I just released on Google Play. You can start on the human side or play as the Arken, recruit companions, and take on bosses together. The Android version includes in-app purchases. One design question I’d love feedback on is how to make an upgrade feel worth it in an automatic fight. When a boss stops your progress, do you spend materials on the weapon you have or wait for a better drop? What would you want to see on the equipment screen before making that choice? If you try …",
+    "published": "Sat, 26 Dec 2026 13:41:20 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-26T14:37:35.756841"
   }
 }
