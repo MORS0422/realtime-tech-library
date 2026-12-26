@@ -21248,5 +21248,45 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-26T14:37:35.756841"
+  },
+  "aadb36605fe8": {
+    "id": "aadb36605fe8",
+    "title": "Watch Untold Studios’ making-of for ‘Christmas Done Just Right’",
+    "link": "https://www.cgchannel.com/2026/12/see-untold-studios-vfx-breakdown-for-christmas-made-just-right/",
+    "summary": "See a charming VFX breakdown of the Three Bears from the fairytale-themed Christmas ad for UK supermarket chain Morrisons.",
+    "published": "Fri, 25 Dec 2026 07:47:14 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-26T23:18:14.573714"
+  },
+  "ac4ce645cf92": {
+    "id": "ac4ce645cf92",
+    "title": "Happy holidays to all CG Channel readers!",
+    "link": "https://www.cgchannel.com/2026/12/happy-holidays-to-all-cg-channel-readers-5/",
+    "summary": "Site updates may be less frequent than usual over the next week, but normal service will resume on Monday 4 January.",
+    "published": "Fri, 25 Dec 2026 06:00:27 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-26T23:18:14.573733"
+  },
+  "06603a0b3918": {
+    "id": "06603a0b3918",
+    "title": "Seoul Commute: a free Windows game with 680 real Seoul commute routes, built with Opus 5.6 Ultra",
+    "link": "https://gamedev.net/blogs/entry/2298909-seoul-commute-a-free-windows-game-with-680-real-seoul-commute-routes-built-with-opus-56-ultra",
+    "summary": "By 프롬프트공방. I can&#x27;t code. Seoul Commute was built in 3 days by describing it in words to Claude Opus 5.6 Ultra (2x usage + a reset pass). Free Windows game: 40 Seoul homes x 17 companies = 680 commute routes on real maps and real transit timetables. Japan&#x27;s GameSpark covered the release: https://www.gamespark.jp/article/2026/12/26/176554.html Trailer: https://www.youtube.com/watch?v=i-TFEORhHCE Free download: https://promptgongbang.itch.io/commute-seoul",
+    "published": "Sat, 26 Dec 2026 14:20:36 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-26T23:18:21.725022"
+  },
+  "6b2fe8eb3d10": {
+    "id": "6b2fe8eb3d10",
+    "title": "Create a platform fighting game or a rpg fight game",
+    "link": "https://gamedev.net/forums/topic/721193-create-a-platform-fighting-game-or-a-rpg-fight-game",
+    "summary": "Hi,I want to create a platform game and I don&#x27;t know how to start.I want to autocreate characters because I don&#x27;t have the tools and my home was under forclosure.I don&#x27;t know how to start and I am trying to find out if I should I use PixelOver or software like that to create my characters . For the poses what can I do?What can I use?I&#x27;m a noob and I want to create a game but I have no idea how to start.I know how to code in C#. Should I use AI to create what I want??",
+    "published": "Sat, 26 Dec 2026 20:26:56 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-26T23:18:21.725041"
   }
 }
