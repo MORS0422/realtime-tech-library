@@ -21308,5 +21308,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-27T14:59:33.457424"
+  },
+  "e8db5d1f963c": {
+    "id": "e8db5d1f963c",
+    "title": "Delivery Wars: making the bag carrier fun in a 2–6 player courier blaster",
+    "link": "https://gamedev.net/forums/topic/721211-delivery-wars-making-the-bag-carrier-fun-in-a-26-player-courier-blaster",
+    "summary": "Hi! We&#x27;re the dev team at NovlaSoft. In Delivery Wars the player carrying the order moves slower, so the team has to escort them or catch a bag thrown over a wall. Blaster knockouts clear the way, but only deliveries score. How would you make the slower carrier role feel exciting rather than like a penalty? Steam page: https://store.steampowered.com/app/5828180/Delivery_Wars/",
+    "published": "Sun, 27 Dec 2026 22:26:55 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-27T23:25:38.162969"
   }
 }
