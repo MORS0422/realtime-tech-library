@@ -21288,5 +21288,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-26T23:18:21.725041"
+  },
+  "93abccdea3d6": {
+    "id": "93abccdea3d6",
+    "title": "My incremental siege could be won with a single button. This is how I am trying to fix it",
+    "link": "https://gamedev.net/blogs/entry/2298913-my-incremental-siege-could-be-won-with-a-single-button-this-is-how-i-am-trying-to-fix-it",
+    "summary": "I make Relic Survivors, a fantasy RPG for phones, on my own. One of its modes is an incremental siege: four heroes hold a wall, you buy upgrades, build towers and fire specials while waves come out of a portal. In the current version you can reach wave 400 by upgrading attack and nothing else. The mode had one real decision, and it was always the same one. Why it happened Damage was multiplicative, and the only thing an enemy had was a pool of health. When damage grows by multiplication and the obstacle is a single number, every other …",
+    "published": "Sun, 27 Dec 2026 11:44:20 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-27T14:59:33.457386"
+  },
+  "f65f5bbef050": {
+    "id": "f65f5bbef050",
+    "title": "[Web] SlopeDrawn – draw one line and ski the generated 3D mountain (free, Three.js)",
+    "link": "https://gamedev.net/forums/topic/721203-web-slopedrawn-draw-one-line-and-ski-the-generated-3d-mountain-free-threejs",
+    "summary": "Hi all — I&#x27;ve been building SlopeDrawn, a free browser game where you draw a single stroke on a 2D canvas and it becomes a 3D ski/snowboard run you can ride. It&#x27;s Three.js + procedural terrain, no login, desktop and mobile: https://slopedrawn.com/ How it works: Stroke → track: pointer samples are cleaned, reversed if drawn uphill, corner-cut three times, then run through a centripetal Catmull-Rom curve sampled to 160 centerline points. Per-point curvature picks catch-fence spots and kicker/gate placement. Terrain: each valley vertex finds its nearest coarse centerline point; inside the run half-width it stays flat, outside it rises into …",
+    "published": "Sun, 27 Dec 2026 13:51:37 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-27T14:59:33.457424"
   }
 }
