@@ -21318,5 +21318,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-27T23:25:38.162969"
+  },
+  "bd0caba90210": {
+    "id": "bd0caba90210",
+    "title": "Designing promo codes players can actually redeem: lessons from maintaining a mobile game guide",
+    "link": "https://gamedev.net/blogs/entry/2298915-designing-promo-codes-players-can-actually-redeem-lessons-from-maintaining-a-mobile-game-guide",
+    "summary": "Disclosure: I run the guide site linked below, and this post was drafted with AI assistance and reviewed before posting. I am sharing it because maintaining a player guide has taught me a lot about how reward systems succeed or fail from the player&#x27;s side of the screen. Promo codes look simple from a design document: give players a string, let them type it in, grant a reward. In practice, almost every step can create friction. Codes get shared as screenshots, copied with trailing spaces, typed in the wrong case, or found weeks after they expire. When that happens, players …",
+    "published": "Mon, 28 Dec 2026 17:24:01 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-28T18:25:03.335649"
   }
 }
