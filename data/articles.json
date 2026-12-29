@@ -21328,5 +21328,15 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-28T18:25:03.335649"
+  },
+  "02c39f9fdcd3": {
+    "id": "02c39f9fdcd3",
+    "title": "[Steam] House of Debt – a first-person slot-machine roguelite with a sinister creditor (free demo out, feedback wanted)",
+    "link": "https://gamedev.net/forums/topic/721068-steam-house-of-debt-a-first-person-slot-machine-roguelite-with-a-sinister-creditor-free-demo-out-feedback-wanted",
+    "summary": "Hi all, I&#x27;m Walter, the solo developer at Meru Studios. The free demo of House of Debt is out now on Steam, and I&#x27;d like feedback from other developers on the design. What it is: a first-person slot-machine roguelite with a sinister creditor. You owe a demon called Kasbeel a fortune in Souls. You fill a hidden warehouse with slot machines, turn their winnings into Souls, and make ten growing payments. After each payment you rewrite the prizes of one machine type for the rest of the run, and later payments add new rules. If you die, the warehouse empties, …",
+    "published": "Tue, 29 Dec 2026 01:22:44 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-29T02:43:46.102649"
   }
 }
