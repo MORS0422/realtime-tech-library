@@ -21338,5 +21338,45 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-29T02:43:46.102649"
+  },
+  "0547572bfe2d": {
+    "id": "0547572bfe2d",
+    "title": "Alexey Vanzhula releases Modeler 27 for Houdini",
+    "link": "https://www.cgchannel.com/2026/12/alexey-vanzhula-releases-modeler-27-for-houdini/",
+    "summary": "Major update to the popular Houdini 3D modeling toolkit revamps the PolyPen and Brush tools, and 'evolves' the Soft Boolean system.",
+    "published": "Tue, 29 Dec 2026 08:54:23 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-29T16:08:47.469072"
+  },
+  "009732e81986": {
+    "id": "009732e81986",
+    "title": "Terragen 4.9 and Terragen Sky 2026.12 are out",
+    "link": "https://www.cgchannel.com/2026/12/planetside-software-releases-terragen-4-9-and-terragen-sky-2026-12/",
+    "summary": "Check out the new features in Planetside Software's landscape-generation tool for games and VFX, and its companion tool for CG skies.",
+    "published": "Tue, 29 Dec 2026 04:00:49 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2026-12-29T16:08:47.469090"
+  },
+  "b277acfc3770": {
+    "id": "b277acfc3770",
+    "title": "Incremental roguelike games: One Mote v1.1 and Fervo's year-end news",
+    "link": "https://gamedev.net/blogs/entry/2298921-incremental-roguelike-games-one-mote-v11-and-fervos-year-end-news",
+    "summary": "Originally published on fervogame.com . Canonical: https://fervogame.com/blog/incremental-roguelike-one-mote-v1-1/ Incremental roguelike games pair the steady climb of an incremental with choices that make each run play differently. You still reset, keep something permanent and start again a little stronger. The difference is that you have to decide how to build along the way. That&#x27;s the direction we took with our incremental game One Mote . It came out on Steam on December 17, 2026 , and the free v1.1 Refraction Update is now live for both the full game and the demo. Here&#x27;s what changed, how to make sense of it if …",
+    "published": "Tue, 29 Dec 2026 15:21:34 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-29T16:08:55.809714"
+  },
+  "8de4660ab576": {
+    "id": "8de4660ab576",
+    "title": "Foxel a fox 🦊 rust voxel game",
+    "link": "https://gamedev.net/forums/topic/721226-foxel-a-fox-rust-voxel-game",
+    "summary": "Looking for friends to collaborate with on some rust voxel server multiplayer game!!!",
+    "published": "Tue, 29 Dec 2026 15:32:20 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-29T16:08:55.809723"
   }
 }
