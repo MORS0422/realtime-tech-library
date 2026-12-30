@@ -21378,5 +21378,55 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-29T16:08:55.809723"
+  },
+  "fc6e006d1574": {
+    "id": "fc6e006d1574",
+    "title": "Our First Characters!",
+    "link": "https://gamedev.net/blogs/entry/2298920-our-first-characters",
+    "summary": "We have been working with @NatValPerez for a while and we have managed to cook up some characters and animations, have a look! Shopkeeper Riko Shopkeeper Miko The Player Model",
+    "published": "Tue, 29 Dec 2026 16:30:24 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-30T01:06:00.429273"
+  },
+  "187729223e93": {
+    "id": "187729223e93",
+    "title": "Cargo Ahoy: Tower Stack is out on iOS and Android, a one-tap pirate cargo stacker",
+    "link": "https://gamedev.net/forums/topic/721197-cargo-ahoy-tower-stack-is-out-on-ios-and-android-a-one-tap-pirate-cargo-stacker",
+    "summary": "Hi everyone, I&#x27;m Daniel from Dunkstone, an indie studio, and this is our first released game. Cargo Ahoy: Tower Stack is a one-tap stacking game. You drop crates onto a pirate ship and keep the tower balanced on a rolling sea while you sail port to port toward Treasure Island. A run lasts about a minute and plays one-handed. One design choice I&#x27;d love feedback on: the sea is the same every run, so there&#x27;s no luck. If the tower falls, it&#x27;s on you, and you can learn each stretch of water. Perfect drops upgrade your cargo, and wave and …",
+    "published": "Tue, 29 Dec 2026 23:20:57 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-30T01:06:00.429301"
+  },
+  "4b0353d77ab2": {
+    "id": "4b0353d77ab2",
+    "title": "Rain Drops 2.0 — Cinematic Rain & Condensation for Unreal Engine 5",
+    "link": "https://realtimevfx.com/t/rain-drops-2-0-cinematic-rain-condensation-for-unreal-engine-5/32528",
+    "summary": "Rain Drops 2.0 — Cinematic Rain &amp; Condensation for Unreal Engine 5 1 post - 1 participant Read full topic",
+    "published": "Wed, 30 Dec 2026 00:33:44 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2026-12-30T01:05:54.735786"
+  },
+  "02faa86344cd": {
+    "id": "02faa86344cd",
+    "title": "The five major events that shaped the game industry in 2026",
+    "link": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+    "summary": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+    "published": "Tue, 29 Dec 2026 20:51:23 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-30T01:06:03.820815"
+  },
+  "98eb1465fc50": {
+    "id": "98eb1465fc50",
+    "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+    "link": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+    "summary": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+    "published": "Tue, 29 Dec 2026 16:17:28 GMT",
+    "source_name": "Game Developer",
+    "category": "multiplat",
+    "fetched_at": "2026-12-30T01:06:03.820836"
   }
 }
