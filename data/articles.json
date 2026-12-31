@@ -21488,5 +21488,25 @@
     "source_name": "GameDev.net - Multiplatform",
     "category": "multiplat",
     "fetched_at": "2026-12-31T00:51:40.213758"
+  },
+  "1f0cd3f0cc0c": {
+    "id": "1f0cd3f0cc0c",
+    "title": "New players quit at level 3, so I cut my tutorial from 19 steps to 6",
+    "link": "https://gamedev.net/blogs/entry/2298926-new-players-quit-at-level-3-so-i-cut-my-tutorial-from-19-steps-to-6",
+    "summary": "I make Relic Survivors, a free fantasy RPG for phones, on my own. Many new players leave around level 3. My guess is that the game kept taking the controls away from them. Every feature had a guided tour. You finished a match, a full screen card explained the next unlock, and the guide walked you through a screen you had not asked for. The hero screen alone had 19 steps. What is still forced Four things: a guided first match, putting on your first ring, six steps on the hero screen, and the second map. After that the guide …",
+    "published": "Thu, 31 Dec 2026 12:00:41 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-31T15:57:58.037132"
+  },
+  "4f18138b54ed": {
+    "id": "4f18138b54ed",
+    "title": "[Web/Mobile] TEN SECONDS AGO — a 48-hour time-loop puzzle game, feedback wanted",
+    "link": "https://gamedev.net/forums/topic/721266-webmobile-ten-seconds-ago-a-48-hour-time-loop-puzzle-game-feedback-wanted",
+    "summary": "I built TEN SECONDS AGO for Slapjam #4 with AI-assisted development. The game has ten rooms and uses a ten-second loop as part of the puzzle design: echoes repeat your past actions, and you have to coordinate them with your current moves. I&#x27;m particularly interested in whether players understand the mechanic naturally, without a long tutorial. When you reach the first door, what do you think will open it? I&#x27;d also love to hear how the controls feel on mobile. Free browser play: https://trokgamestudio.itch.io/ten-seconds-ago",
+    "published": "Thu, 31 Dec 2026 14:46:31 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2026-12-31T15:57:58.037154"
   }
 }
