@@ -21538,5 +21538,35 @@
     "source_name": "Game Developer",
     "category": "multiplat",
     "fetched_at": "2027-01-01T01:08:52.825621"
+  },
+  "79d953beb271": {
+    "id": "79d953beb271",
+    "title": "3D Environment Artist — Forest Environment & Game-Ready Assets (Paid Work Only)",
+    "link": "https://gamedev.net/blogs/entry/2298936-3d-environment-artist-forest-environment-game-ready-assets-paid-work-only",
+    "summary": "I&#x27;m a 3D Environment Artist specializing in stylized forest environments, vegetation, natural assets, and game-ready environment modeling . My focus is creating detailed forest environments with a stylized, hand-painted aesthetic, suitable for horror, adventure, and fantasy games. My Main Skills Forest environment modeling Tree and vegetation modeling Organic environment assets Rock, terrain, and natural prop modeling Low/Mid-poly game-ready assets Hand-painted texturing Modular building modeling Environment composition and level assembly Game-ready asset optimization Unity and Unreal Engine environment preparation Software: Blender, Substance Painter, Photoshop, Unity, Unreal Engine Previous Work Stylized Forest Environment — Original Environment Project A complete stylized forest environment …",
+    "published": "Fri, 01 Jan 2027 12:14:31 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "ue",
+    "fetched_at": "2027-01-01T16:17:15.085750"
+  },
+  "2e1c9992bcdc": {
+    "id": "2e1c9992bcdc",
+    "title": "[Android] Supertall! — What did you try to drag when you built your second floor?",
+    "link": "https://gamedev.net/forums/topic/721271-android-supertall-what-did-you-try-to-drag-when-you-built-your-second-floor",
+    "summary": "I’m an architect making a skyscraper sim for Android. I spend a lot of time drawing sections through buildings, and I wanted to see what would happen if I could press play on one. I’m looking for fresh eyes on a very small part of Supertall! Start with the lobby, put an office one floor above it and get the first person upstairs. Try it without the tutorial if you can. I’ve played this build enough that my thumb goes straight to the right spot. I’d love to know where yours went first, particularly if you tapped something that looked …",
+    "published": "Fri, 01 Jan 2027 14:05:24 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2027-01-01T16:17:15.085768"
+  },
+  "bd55c93d4309": {
+    "id": "bd55c93d4309",
+    "title": "Free browser tool: motion vectors from any flipbook, and how much they help on yours",
+    "link": "https://realtimevfx.com/t/free-browser-tool-motion-vectors-from-any-flipbook-and-how-much-they-help-on-yours/32541",
+    "summary": "Hi! I made a small free tool that computes the motion vectors of a flipbook in the browser. Nothing to install, no account, and the sheet stays on your machine: dimensionalmios.github.io Flipbook motion vector generator: free, online, from any sprite sheet Drop a sprite sheet and get its motion vector texture as a PNG, for smooth slow motion in Godot, in Unity's VFX Graph or in a shader of your own. See the result before you save it, or get a sheet with 2 to 4 times as many frames. Free, nothing to... You drop a sheet, check the grid, and get the motion sheet as a PNG, with a side by side preview in slow motion. What I wanted most was an honest number. The tool takes a frame out, rebuilds it from its two neighbours, and tells you how much closer it gets than a plain fade. On a few sheets: a drawn fire loop: 60 % closer a soft smoke sheet (30 frames, CC0): 44 % six small realistic explosions (CC0, 100 px a frame): 21 to 27 % four bigger ones (CC0, 256 px a frame): 3 % at best, too much changes from one frame to the next an electric arc: nothing, and it says so The limits: a move is at most 1/8 of a frame, the motion sheet is 160 px a frame at most, and things that flash or cross the frame at once cannot be followed. I tested the shader in Godot. The Unity settings come from the documentation, and I have not tried the PNG in Unreal’s Flipbook_MotionVectors yet, so if someone does, I would like to know what needs changing. The code was written with the help of an AI assistant, then reviewed and tested by hand. The motion itself is plain optical flow (Lucas-Kanade), no neural network. Which sheets does it fail on for you? 1 post - 1 participant Read full topic",
+    "published": "Fri, 01 Jan 2027 12:37:49 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ue",
+    "fetched_at": "2027-01-01T16:17:06.335039"
   }
 }
