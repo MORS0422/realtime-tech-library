@@ -21568,5 +21568,55 @@
     "source_name": "Realtime VFX",
     "category": "ue",
     "fetched_at": "2027-01-01T16:17:06.335039"
+  },
+  "c6f3fcad83db": {
+    "id": "c6f3fcad83db",
+    "title": "Howler 2027.2 is out with new pyro and video editing toolsets",
+    "link": "https://www.cgchannel.com/2026/12/howler-2027-is-out-with-new-3d-environment-howler-3d/",
+    "summary": "Check out the new features in the digital painting and animation software, including an integrated four-track video editor.",
+    "published": "Thu, 31 Dec 2026 06:30:44 +0000",
+    "source_name": "CG Channel",
+    "category": "ta",
+    "fetched_at": "2027-01-02T01:00:57.585774"
+  },
+  "130f6fac4442": {
+    "id": "130f6fac4442",
+    "title": "How do you make a chase feel fair? (journal #1)",
+    "link": "https://gamedev.net/blogs/entry/2298939-how-do-you-make-a-chase-feel-fair-journal-1",
+    "summary": "First dev journal for Mad Hens! 🐔 Don&#x27;t Drop The Egg. In the game, you sneak up to a sleeping giant hen, take an egg and run home while holding it over your head. If she touches you, you drop it. For other devs who&#x27;ve made chase games: how do you keep the chase tense without making players feel cheated? https://www.roblox.com/games/98937264702078/Mad-Hens-Dont-Drop-The-Egg",
+    "published": "Fri, 01 Jan 2027 21:25:45 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2027-01-02T01:01:14.440043"
+  },
+  "bea1d74d3bcc": {
+    "id": "bea1d74d3bcc",
+    "title": "[Free Browser & Android RTS] Rome: War of Empires — 3D Real-Time Battles (Rome, Carthage, Macedonia & Gaul)",
+    "link": "https://gamedev.net/forums/topic/721114-free-browser-android-rts-rome-war-of-empires-3d-real-time-battles-rome-carthage-macedonia-gaul",
+    "summary": "Hi everyone! We just released Rome: War of Empires , a free 3D real-time tactical strategy game you can play right in your browser (no download required) or on Android. Key features: 4 distinct ancient armies with unique units: Rome (legionaries &amp; praetorians), Carthage (war elephants), Macedonia (sarissa pike phalanxes), and Gaul (Celtic chariots). Real-time 3D tactical battles with unit formations, flanking, and campaign map progression. 100% free to play on desktop/mobile browser or via Android APK. Links: Play directly in browser: https://rome-war-of-empires.surge.sh/ Game page &amp; info: https://gameplayzone-dfq.pages.dev/juegos/rome-war-of-empires/ Short 3D gameplay preview: https://youtube.com/shorts/RIKgOm8QkCo Android APK: https://www.androidhit.de/en/app/rome-war-of-empires-com-gameplayzone-romewarofempires-web Feedback on unit balance, …",
+    "published": "Fri, 01 Jan 2027 23:29:24 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2027-01-02T01:01:14.440099"
+  },
+  "5f48a9baba27": {
+    "id": "5f48a9baba27",
+    "title": "Hovl: Sketch #71 Christmas Tree",
+    "link": "https://realtimevfx.com/t/hovl-sketch-71-christmas-tree/32546",
+    "summary": "Hi guys, Happy new year! My idea for this effect is lighting up the New Year’s star on the Christmas tree. 3 posts - 1 participant Read full topic",
+    "published": "Sat, 02 Jan 2027 00:32:39 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2027-01-02T01:00:58.479120"
+  },
+  "864525aa405a": {
+    "id": "864525aa405a",
+    "title": "Juls: Sketch #71 Christmas Tree",
+    "link": "https://realtimevfx.com/t/juls-sketch-71-christmas-tree/32543",
+    "summary": "Hi, I’d love to join this challenge! My idea is to create a Norway spruce that was decorated for Christmas some time ago and is now heavily loaded with snow, with some branches visibly bending under its weight. It’s nearing the end of winter, and the tree is getting a really tired of all the Christmas festivities and the weight it’s been carrying. Eventually, it has had enough and vigorously shakes everything off, much like a dog shaking water off its fur. Visually, I’m aiming for a realistic look, while introducing a bit of Disney-like exaggeration and personification through motion. I’d like to give this tree a slightly grumpy personality and communicate its character through movement. Let’s see how it goes! 1 post - 1 participant Read full topic",
+    "published": "Fri, 01 Jan 2027 20:09:32 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2027-01-02T01:00:58.479175"
   }
 }
