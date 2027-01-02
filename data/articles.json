@@ -21618,5 +21618,35 @@
     "source_name": "Realtime VFX",
     "category": "ta-render",
     "fetched_at": "2027-01-02T01:00:58.479175"
+  },
+  "4d938356614b": {
+    "id": "4d938356614b",
+    "title": "My Hardcore mode sold \"one life\" as a challenge. Players always had one life",
+    "link": "https://gamedev.net/blogs/entry/2298940-my-hardcore-mode-sold-one-life-as-a-challenge-players-always-had-one-life",
+    "summary": "I make Relic Survivors, a free fantasy RPG for phones, on my own. Every level of the story campaign can be played in Normal or in Hardcore. While redrawing the card where you pick one of the two, I read my own list of Hardcore rules and noticed that one of them was nonsense. The list said: double enemy health, more enemy damage, one potion, no team, one life. But you have one life in Normal too. I had been selling something everybody already had. More health is not more danger That made me look at the other rules with …",
+    "published": "Sat, 02 Jan 2027 11:43:50 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2027-01-02T14:59:34.955232"
+  },
+  "38e8e7798cf9": {
+    "id": "38e8e7798cf9",
+    "title": "[Android] Journey of the Black Sun: too many buttons for one thumb?",
+    "link": "https://gamedev.net/forums/topic/721287-android-journey-of-the-black-sun-too-many-buttons-for-one-thumb",
+    "summary": "Hi, I&#x27;m a solo developer from Japan with a day job. This is my action RPG for Android, released on December 24. It&#x27;s played in portrait with one hand. That left me with attack, guard, dodge, run, two potions and up to five skills, all at the bottom of the screen. I let players rearrange them, but I&#x27;d like the default layout to be good enough. Video: https://www.youtube.com/watch?v=TwuEHyNd4g8 Which buttons would you move, hide or combine? If you&#x27;ve made a one-handed action game, what worked for you? I&#x27;m not a native English speaker, so I used AI to help write …",
+    "published": "Sat, 02 Jan 2027 14:57:56 +0000",
+    "source_name": "GameDev.net - Multiplatform",
+    "category": "multiplat",
+    "fetched_at": "2027-01-02T14:59:34.955266"
+  },
+  "f82cc5675eb8": {
+    "id": "f82cc5675eb8",
+    "title": "Shimi : Sketch #71",
+    "link": "https://realtimevfx.com/t/shimi-sketch-71/32553",
+    "summary": "I am planning to make a Christmas tree out of a digital webs…lets see how it turns out. (just a ref from pinterest) 1 post - 1 participant Read full topic",
+    "published": "Sat, 02 Jan 2027 11:19:31 +0000",
+    "source_name": "Realtime VFX",
+    "category": "ta-render",
+    "fetched_at": "2027-01-02T14:59:29.858245"
   }
 }
